@@ -1,8 +1,8 @@
-# AzureArchive Scenario Skill 4.0
+# AzureArchive Scenario Skill 4.1
 
-The original 1.6 skill has been replaced with the complete 4.0 package. The old `_skill` and `_skill2` paths contain updated compatibility copies.
+The original 1.6 skill has been replaced with the complete 4.1 package. The old `_skill` and `_skill2` paths contain updated compatibility copies.
 
-- Copy the complete [azurearchive-scenario](azurearchive-scenario/) folder to `~/.agents/skills/azurearchive-scenario/` for Codex or `~/.claude/skills/azurearchive-scenario/` for Claude Code. Install the scripts, references, assets and examples together.
+- Copy the complete [azurearchive-scenario](azurearchive-scenario/) folder to `~/.gemini/config/skills/azurearchive-scenario/` (Antigravity), `~/.agents/skills/azurearchive-scenario/` (Codex), or `~/.claude/skills/azurearchive-scenario/` (Claude Code). Install the scripts, references, assets and examples together.
 - For clients supporting skill archives, download [azurearchive-scenario.skill](azurearchive-scenario.skill).
 - Set one Auto option in every choice node. `validate/compile --require-auto --require-title` detects missing defaults; Auto is stored as DefaultOptionId, not added to the option text.
 - Native compilation produces a browsable `.aas` and checks source/output hashes and missing resources. Compilation does not confirm playback or recording.
@@ -16,3 +16,5 @@ See [LICENSE](LICENSE). This is a third-party skill; it does not include the app
 Fill both PreviewTitle and entry.Title before delivery. Preserve existing titles; choose a fitting story title when absent. `--require-title` rejects missing titles before compilation.
 
 Version 4.0 adds local IndexTTS-2.5 AI dubbing in Chinese/Japanese: one character reference, three candidates per line, audio QC, LineId binding and project-local VoiceOverrides. Use `dub_tool.py prepare/render/apply`, then compile with `--require-voices`. Models and original voice libraries stay outside this repository. Human listening review remains necessary. See [AI dubbing](azurearchive-scenario/references/ai-dubbing.md).
+
+Version 4.1 fixes TTS text sanitization (`[RRGGBB]`/`[-]`, `[/ruby]`, and `#` stage commands), confirms compatibility with AzureArchive 1.0.1, adds Antigravity notes, and sanitizes machine-specific paths.

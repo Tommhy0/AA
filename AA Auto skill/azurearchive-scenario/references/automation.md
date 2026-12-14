@@ -2,7 +2,7 @@
 
 `scripts/aa_tool.py` 只使用 Python 标准库。自动编译由 AzureArchive 的 **AuthoringService / AuthoringCompiler 原生实现**执行，成品为二进制 `.aas`，不是把 JSON 改后缀。
 
-本机验证组合：AzureArchive 1.0 beta（Unity 2023.2.22f1，包含 AzureArchive.Automation API）、BepInEx 6 IL2CPP / .NET 6.0.7。随技能附带 `assets/compiler/AAKit.CompilerBridge.dll` 和源码。其他程序版本须具有同样接口；缺少 BepInEx 或 API 时脚本明确失败，不自动下载或替换程序。
+已验证组合：AzureArchive 1.0 beta ~ 1.0.1（Unity 2023.2.22f1，包含 AzureArchive.Automation API）、BepInEx 6 IL2CPP / .NET 6.0.7。随技能附带 `assets/compiler/AAKit.CompilerBridge.dll` 和源码。其他程序版本须具有同样接口；缺少 BepInEx 或 API 时脚本明确失败，不自动下载或替换程序。若只需跨端轻量播放，`.aap2` 也可直接导入兼容播放器（如 StoryLite 3 /《蔚蓝剧场》），但官方 `.aas` 成品仍以 AzureArchive 原生编译器为准。
 
 ## 命令
 
@@ -24,7 +24,7 @@ python -B -X utf8 scripts/aa_tool.py compile "工程.aap2" --require-auto --requ
 - `--timeout 90`：限制本次原生子进程等待时间；超时只关闭本次子进程，保留诊断日志。
 - `--play`：编译后在一个正常可见的 AzureArchive 窗口请求打开本次 `.aas`，无需编辑模式。返回 `play_requested` 表示程序接受了播放请求，不代表人工看过全部演出。
 
-`discover` 同时列出普通 LocalLow 和实际存在的打包应用根。数据根有歧义时必须明确 `--data-root`。程序位置也可通过 `AZUREARCHIVE_EXE` 或 `--exe` 指定；原机器路径只是候选。不要在其他机器照抄 ASUS 或 Claude 包路径。
+`discover` 同时列出普通 LocalLow 和实际存在的打包应用根。数据根有歧义时必须明确 `--data-root`。程序位置可通过环境变量 `AZUREARCHIVE_EXE` 或 `--exe` 指定。不要在不同机器间照抄个人用户名或特定桌面端的 MSIX 包路径。
 
 ## 编译如何运行
 

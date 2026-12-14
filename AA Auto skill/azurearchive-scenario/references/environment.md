@@ -2,11 +2,12 @@
 
 不要从聊天客户端名称推断 MSIX 重定向。先发现实际程序、数据根、缓存和 Addressables catalog，再执行写入或启动。
 
-- Windows 常见程序位置是用户选定的 AzureArchive 目录；原记录位置为 `E:\BaiduNetdiskDownload\AzureArchive_Win_1.0_beta\AzureArchive.exe`，这是本机候选，不是通用路径。
+- Windows 程序位置由用户选定，通常通过 `--exe "<AzureArchive目录>\AzureArchive.exe"` 或环境变量 `AZUREARCHIVE_EXE` 指定；`discover` 也会扫描当前工作目录、父目录及桌面/下载下的 `AzureArchive*\AzureArchive.exe`。
+- 已验证版本覆盖 AzureArchive `1.0 beta` 至 `1.0.1`（`1.0.0-fix` 将配音缺失调整为不计作资源缺失并修复 AUTO 等待时间，`1.0.1` 新增曲线编辑器；现有 `AAKit.CompilerBridge.dll` 在 `1.0.1` 下实测可正常无头编译）。
 - 常见 LocalLow 根为 `<用户目录>\AppData\LocalLow`。打包应用可能有 `<LocalAppData>\Packages\<包名>\LocalCache\LocalLow`。只检查确实存在的候选；可从 `user_settings.json` 的 workspacePath/cachePath 查找用户自定义位置。
 - 数据一般在 `foxxlight\AzureArchive\data`，工程在 projects，成品在 saves；Addressables catalog 一般位于数据根同级 `com.unity.addressables`。
 - 缓存一般在 `Unity\foxxlight_AzureArchive`。文件是哈希名，可能无 `.bundle` 后缀，不能用扫描 `*.bundle` 判断安装情况。目录存在也不能证明完整。
-- 原 Claude 桌面版记录使用 `Claude_pzs8sxrjxfjjc` 的包目录；这不是 Codex 实测。Codex、Claude Code、VSCode、外部终端分别探测，不机械替换产品名。
+- 不同桌面客户端可能存在 MSIX 虚拟化重定向（位于 `<LocalAppData>\Packages\<应用包名>\LocalCache\LocalLow`）。Antigravity、Codex、Claude Code、VSCode、外部终端应各自实时探测，不机械套用其他客户端或机器的包目录。
 
 `scripts/aa_tool.py discover` 列出候选路径与非空 catalog/cache 状态，`--data-root` 或 `--exe` 可明确覆盖。候选有歧义时检查用户设置和最近运行日志，不能静默选择有资源的旧根作为当前程序数据根。
 

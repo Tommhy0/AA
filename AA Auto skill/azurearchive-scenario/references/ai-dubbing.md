@@ -1,13 +1,13 @@
-# AI 配音（4.0）
+# AI 配音（4.1）
 
-依据用户提供的 `E:/IndexTTS/README.md` 部署与试听报告（2026-10-16），采用 **IndexTTS-2.5 零样本克隆 + 单条参考音**，中文、日文均使用此路线。该路径是本机部署位置，其他机器通过参数指定。模型、虚拟环境、原声库和生成音频不打包进技能或上传 GitHub。
+依据本地 IndexTTS 部署与试听报告（2026-10-16），采用 **IndexTTS-2.5 零样本克隆 + 单条参考音**，中文、日文均使用此路线。部署根目录因机器而异（本机示例为 `G:/IndexTTS`，其他机器通过参数 `--refs` / `--repo` 指定）。模型、虚拟环境、原声库和生成音频不打包进技能或上传 GitHub。
 
 ## 环境与角色选材
 
-- 本机部署：`E:/IndexTTS/repo/.venv/Scripts/python.exe`、`repo/checkpoints/config.yaml`；常规参考音在 `E:/IndexTTS/refs/refs.json`（275 项），状态参考在 `E:/IndexTTS/refs_modes/refs.json`。先确认实际文件，不把快照当作当前安装证明。
+- 常见部署结构：`<IndexTTS目录>/repo/.venv/Scripts/python.exe`、`repo/checkpoints/config.yaml`；常规参考音在 `<IndexTTS目录>/refs/refs.json`（275 项），状态参考在 `<IndexTTS目录>/refs_modes/refs.json`（本机示例位置 `G:/IndexTTS`）。先确认实际文件，不把快照当作当前安装证明。
 - `refs.json` 的 `path_name` 是配音映射键，与 AA 的韩文资源名、中文显示名不是同一个标识。用 cast 显式对应；不要靠字符串相似度猜学生或衣装。同角色不同状态可选 `hoshino_daily`、`hoshino_serious`、`mika_excited`、`mika_tender`；只有相应参考音库存在时可用。
 - 优先单条、干净、完整、无 BGM 的角色原声，约 6–15 秒，优选 8–14 秒；模型会截断过长参考。平静独白优先，不机械使用喊叫、战斗、标题和 UI 短音；台词情绪明显变化时换同角色相应状态参考，而不是所有句子都用平静档。
-- 现有主管线为 `E:/IndexTTS/_scripts/aa_dub.py`，可继续单独生成场景。技能的 `scripts/dub_tool.py` 专门处理 AAP2 的 LineId、分支、资源包和源文件版本，避免场景脚本跳过缺失角色或重排索引后错配台词。
+- 若部署目录含独立场景脚本 `<IndexTTS目录>/_scripts/aa_dub.py`，可继续单独生成场景。技能的 `scripts/dub_tool.py` 专门处理 AAP2 的 LineId、分支、资源包和源文件版本，并在 `prepare` 阶段自动剥离富文本标签（`[size]`、`[ruby]`/`[/ruby]`、`[RRGGBB]`/`[-]`）及 `#` 前缀额外演出指令，避免场景脚本跳过缺失角色、重排索引或误读演出指令。
 - 缺参考时先明确缺少的角色，不擅自换音色。已有 `make_refs.py --char <path_name>` 可按需构建，保留来源。报告快照：原声元数据 278 角色/18,830 条，18,607 个独立 MP3；阿洛娜、普拉娜等 NPC 不在该库。SchaleDB 中日文转写共用日语原声，中文转写不是中文原配。
 
 ## 生成与质检决策
@@ -43,13 +43,13 @@
 完整示例工程可使用 [Schale_Demo.cast.json](../examples/Schale_Demo.cast.json)；它对应常规参考库，不包含状态专用音色。
 
 ```powershell
-python -B -X utf8 scripts/dub_tool.py prepare "剧情.aap2" --cast "cast.json" --refs "E:/IndexTTS/refs" --plan "任务/plan.json"
+python -B -X utf8 scripts/dub_tool.py prepare "剧情.aap2" --cast "cast.json" --refs "G:/IndexTTS/refs" --plan "任务/plan.json"
 ```
 
 3. 用现有 IndexTTS 虚拟环境生成，模型只加载一次；输出目录必须全新，避免上次音频混入结果。
 
 ```powershell
-& "E:/IndexTTS/repo/.venv/Scripts/python.exe" -B -X utf8 scripts/dub_tool.py render "任务/plan.json" --repo "E:/IndexTTS/repo" --out "任务/render"
+& "G:/IndexTTS/repo/.venv/Scripts/python.exe" -B -X utf8 scripts/dub_tool.py render "任务/plan.json" --repo "G:/IndexTTS/repo" --out "任务/render"
 ```
 
 `report.json` 保存逐行/逐候选信息，`_scene_full.wav` 与 `timeline.json` 用于试听。**试听拼接按节点数组顺序，含替代分支，不等于选定 Auto 路线的连续演出**。按 LineId 定位试听；需要剧情顺序时在 AA 内播放。`listening_reviewed:false` 不可写成已验收。

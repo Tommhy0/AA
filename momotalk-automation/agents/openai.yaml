@@ -1,0 +1,4 @@
+interface:
+  display_name: "MomoTalk 剧情自动化"
+  short_description: "AI 一键生成或手动输入剧情，自动转换并导入 MomoTalk 编辑器"
+  default_prompt: "使用 /momotalk-automation 生成一段 MomoTalk 剧情并自动导入编辑器。"

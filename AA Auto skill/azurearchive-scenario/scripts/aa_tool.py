@@ -292,9 +292,9 @@ def discover():
                                    custom_paths=custom))
     exe_candidates = []
     if os.environ.get('AZUREARCHIVE_EXE'): exe_candidates.append(Path(os.environ['AZUREARCHIVE_EXE']))
-    exe_candidates.append(Path('E:/BaiduNetdiskDownload/AzureArchive_Win_1.0_beta/AzureArchive.exe'))
-    for parent in [Path.cwd(), Path.cwd().parent]:
-        exe_candidates.extend(parent.glob('AzureArchive*/AzureArchive.exe'))
+    for parent in [Path.cwd(), Path.cwd().parent, user / 'Desktop', user / 'Downloads']:
+        if parent.is_dir():
+            exe_candidates.extend(parent.glob('AzureArchive*/AzureArchive.exe'))
     return dict(ok=True, executables=sorted({str(p.resolve()) for p in exe_candidates if p.is_file()}), candidates=candidates)
 
 

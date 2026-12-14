@@ -1,6 +1,13 @@
 # 更新日志（AzureArchive 剧情技能）
 
-当前版本：**4.0**。自动编译版原标记 1.7，按用户要求修正为 **2.0**；功能内容不变，后续气泡指引版为 **2.1**。
+当前版本：**4.1**。自动编译版原标记 1.7，按用户要求修正为 **2.0**；功能内容不变，后续气泡指引版为 **2.1**。
+
+## 4.1 — 2026-12-14（UTC+8）
+
+- 修复 `dub_tool.py` 的 `plain()` 文本清洗：正确剥离 `[/ruby]`、十六进制颜色标签 `[RRGGBB]`/`[RRGGBBAA]`/`[-]`，以及 `#wait`、`#bgshake`、`#fx`、`#zmc`、`#st`/`#stm`、`#clearST`、`#<栏位>;fx;shot`、`#hidemenu`/`#showmenu` 等额外演出指令，纯指令行自动跳过不送入 TTS，并补充单元测试。
+- 同步 `references/ai-dubbing.md` 的 IndexTTS 路径示例为 `G:/IndexTTS`（迁盘后实测通过）。
+- 同步 `references/environment.md` 与 `references/automation.md` 对 AzureArchive `1.0.1` 的真机编译兼容记录，补充 Antigravity 客户端与跨端兼容播放器说明；移除 `README.md` 悬空入口描述。
+- 移除 `aa_tool.py` 及参考文档中的个人路径、用户名与 MSIX 机器包名，清理残留的 `examples/Schale_Demo.aap.lock`。
 
 ## 4.0 — 2026-10-17（UTC+8）
 

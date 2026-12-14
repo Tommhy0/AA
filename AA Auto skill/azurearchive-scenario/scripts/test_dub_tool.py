@@ -117,6 +117,24 @@ class DubbingChecks(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, 'no automatic download'):
             dub.preflight(self.root/'repo')
 
+    def test_plain_strips_richtext_and_extra_commands(self):
+        self.assertEqual(dub.plain('[size=200][FF0000]重要[/size][-][ruby=せんせい]老师[/ruby]好'), '重要老师好')
+        self.assertEqual(dub.plain('[FF0000FF]红字[-]和[补充]与#1名'), '红字和[补充]与#1名')
+        scripted = '#bgshake\n#wait;500\n#3;fx;shot\n#zmc;smooth;0,100;1.2;500\n#hidemenu\n喂，小心！'
+        self.assertEqual(dub.plain(scripted), '喂，小心！')
+        self.assertEqual(dub.plain('#wait;300 等等，老师！'), '等等，老师！')
+        self.assertEqual(dub.plain('#stm;[0,0];instant;60;第一章\n#clearST'), '')
+
+        # A command-only dialogue line should be skipped as no spoken text.
+        spoken = next(l for l in dub.lines(self.project) if l['isDialogScript'])
+        lid = spoken['LineId']
+        spoken['text'] = '#bgshake\n#wait;500'
+        self.source.write_bytes(b'AAP2\n'+json.dumps(self.project, ensure_ascii=False).encode())
+        self.args.only = None
+        plan = self.prepared()
+        self.assertNotIn(lid, {j['line_id'] for j in plan['jobs']})
+        self.assertTrue(any(s['line_id'] == lid and s['reason'] == 'no spoken text' for s in plan['skipped']))
+
     def test_missing_voice_compile_blocks_before_publish(self):
         args = argparse.Namespace(project=self.source, require_auto=True, require_title=True,
             require_voices=True, exe='unused', no_publish=False, data_root='unused', work_dir=self.root,

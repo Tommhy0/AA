@@ -2,7 +2,7 @@
 name: azurearchive-scenario
 description: 创作、修改和自动编译 AzureArchive 的 .aap2 剧情工程，按剧情证据减少 OOC，使用本地 IndexTTS 为剧情生成中日 AI 配音并接入语音资源包，查询或排查演出资源。适用于 AzureArchive、.aap2/.aas 及剧情配音；普通网页 BA 风格改造不使用本技能。
 metadata:
-  version: "4.0"
+  version: "4.1"
 ---
 
 # AzureArchive 剧情创作

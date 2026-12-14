@@ -40,9 +40,21 @@ def lines(project):
 
 
 def plain(text):
-    # Strip known presentation markup only; never pass extra commands to the TTS.
-    text = re.sub(r'<[^>]+>|\[(?:/?(?:color|size|b|i|u)|ruby)[^\]]*\]|\[_ruby\]', '', text)
-    return text.replace('\r', '').strip()
+    # Strip known presentation markup and AA extra commands; never pass them to TTS.
+    text = text.replace('\r', '')
+    text = re.sub(
+        r'(?im)^[ \t]*#(?:wait;\d+|bgshake|fx;[^\s\n]+|zmc;[^\s\n]+|stm?;[^\n]*|clearST|\d+;fx;[^\s\n]+|(?:hide|show)menu)[ \t]*$',
+        '',
+        text,
+    )
+    text = re.sub(r'(?i)#(?:wait;\d+|bgshake|clearST|(?:hide|show)menu)\b', '', text)
+    text = re.sub(
+        r'<[^>]+>|\[(?:/?(?:color|size|b|i|u|ruby)[^\]]*|-|_ruby|[0-9a-fA-F]{6}(?:[0-9a-fA-F]{2})?)\]',
+        '',
+        text,
+    )
+    text = re.sub(r'\n{2,}', '\n', text)
+    return text.strip()
 
 
 def checked_plan(plan):

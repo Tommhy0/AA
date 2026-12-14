@@ -1,0 +1,6880 @@
+{
+  "source": "https://BlueArcbox.github.io/resources/Momotalk/students.json",
+  "config_source": "https://BlueArcbox.github.io/resources/Momotalk/imageDomain.json",
+  "fetched_at": "2026-12-14T10:42:21.458048+00:00",
+  "characters": [
+    {
+      "Id": 104,
+      "Name": "阿罗娜",
+      "Nickname": [
+        "Arona",
+        "アロナ",
+        "彩奈",
+        "蓝色恶魔",
+        "阿罗娜",
+        "아로나"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Unreleased/Arona.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Arona_Icon.png"
+      ],
+      "School": "SCHALE",
+      "Club": "Shittim Chest"
+    },
+    {
+      "Id": 173,
+      "Name": "普拉娜",
+      "Nickname": [
+        "A.R.O.N.A",
+        "Purana",
+        "プラナ",
+        "星奈",
+        "普拉娜"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Unreleased/Purana.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/A.R.O.N.A_Icon.png"
+      ],
+      "School": "SCHALE",
+      "Club": "Shittim Chest"
+    },
+    {
+      "Id": 105,
+      "Name": "空",
+      "Nickname": [
+        "Sora",
+        "ソラ",
+        "便利店",
+        "天使24",
+        "空",
+        "额头",
+        "소라"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Unreleased/Sora.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Sora_Icon.png"
+      ],
+      "School": "SCHALE",
+      "Club": "Angel 24"
+    },
+    {
+      "Id": 917,
+      "Name": "联邦学生会会长",
+      "Nickname": [
+        "GSC President",
+        "President",
+        "联邦学生会会长",
+        "联邦学生会长",
+        "聯邦學生會長",
+        "連邦生徒会長",
+        "총학생회장"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Unreleased/President.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/GSC_President_Icon.png"
+      ],
+      "School": "SCHALE",
+      "Club": "General Student Council"
+    },
+    {
+      "Id": 183,
+      "Name": "凛",
+      "Nickname": [
+        "Rin",
+        "リン",
+        "凛",
+        "琳",
+        "린"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Unreleased/Rin.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Rin_Icon.png",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Rin_Ark_Uniform_Icon.png"
+      ],
+      "School": "SCHALE",
+      "Club": "General Student Council"
+    },
+    {
+      "Id": 184,
+      "Name": "桃香",
+      "Nickname": [
+        "Momoka",
+        "モモカ",
+        "明太子",
+        "桃香",
+        "毛毛力",
+        "모모카"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Unreleased/Momoka.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Momoka_Icon.png",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Momoka_Ark_Uniform_Icon.png"
+      ],
+      "School": "SCHALE",
+      "Club": "General Student Council"
+    },
+    {
+      "Id": 169,
+      "Name": "花耶",
+      "Nickname": [
+        "Kaya",
+        "カヤ",
+        "卡娅",
+        "大花老师",
+        "花小将",
+        "花耶",
+        "카야"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Unreleased/Kaya.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Kaya_Icon.png"
+      ],
+      "School": "SCHALE",
+      "Club": "General Student Council"
+    },
+    {
+      "Id": 168,
+      "Name": "步美",
+      "Nickname": [
+        "20钻",
+        "Ayumu",
+        "アユム",
+        "步美",
+        "아유무"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Unreleased/Ayumu.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Ayumu_Icon.png",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Ayumu_Ark_Uniform_Icon.png"
+      ],
+      "School": "SCHALE",
+      "Club": "General Student Council"
+    },
+    {
+      "Id": 171,
+      "Name": "葵",
+      "Nickname": [
+        "Aoi",
+        "アオイ",
+        "葵",
+        "아오이"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Unreleased/Aoi.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Aoi_Icon.png"
+      ],
+      "School": "SCHALE",
+      "Club": "General Student Council"
+    },
+    {
+      "Id": 275,
+      "Name": "灰音",
+      "Nickname": [
+        "Haine",
+        "ハイネ",
+        "海因",
+        "灰音",
+        "하이네"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Unreleased/Haine.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Haine_Icon.png"
+      ],
+      "School": "SCHALE",
+      "Club": "General Student Council"
+    },
+    {
+      "Id": 276,
+      "Name": "李",
+      "Nickname": [
+        "Sumomo",
+        "スモモ",
+        "李",
+        "스모모"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Unreleased/Sumomo.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Sumomo_Icon.png"
+      ],
+      "School": "SCHALE",
+      "Club": "General Student Council"
+    },
+    {
+      "Id": 288,
+      "Name": "梦",
+      "Nickname": [
+        "Yume",
+        "ユメ",
+        "夢",
+        "梦",
+        "몽"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Unreleased/Yume.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Unreleased/Yume_2.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Hoshino_Past_2.png",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Yume_Icon.png"
+      ],
+      "School": "Abydos",
+      "Club": "Abydos Student Council"
+    },
+    {
+      "Id": 380,
+      "Name": "星野*恐怖",
+      "Nickname": [
+        "Hoshino(Terror)",
+        "Hoshino_Terror",
+        "ホシノ＊テラー",
+        "星野*恐怖",
+        "호시노(테라)"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Unreleased/Hoshino_Terror.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Hoshino_Terror_Icon.png"
+      ],
+      "School": "Abydos",
+      "Club": "Countermeasure"
+    },
+    {
+      "Id": 515,
+      "Name": "未来",
+      "Nickname": [
+        "Mirai",
+        "ミライ",
+        "未來",
+        "未来",
+        "미라이"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Unreleased/Mirai.webp"
+      ],
+      "School": "Millennium",
+      "Club": "Pseudosciences Department"
+    },
+    {
+      "Id": 386,
+      "Name": "微笑教授",
+      "Nickname": [
+        "Dr. Niyaniya",
+        "Niyaniya",
+        "Professor Smug",
+        "Smiling Professor",
+        "ニヤニヤ教授",
+        "尼亚尼亚教授",
+        "微笑教授",
+        "眯眯眼教授",
+        "笑眯眯教授",
+        "笑笑教授",
+        "笑面教授",
+        "히죽히죽 교수"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Unreleased/Niyaniya.webp"
+      ],
+      "School": "Hyakkiyako",
+      "Club": ""
+    },
+    {
+      "Id": 174,
+      "Name": "葛叶",
+      "Nickname": [
+        "Kuzunoha",
+        "クズノハ",
+        "葛叶",
+        "葛葉",
+        "쿠즈노하"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Unreleased/Kuzunoha.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Kuzunoha_Icon.png"
+      ],
+      "School": "Hyakkiyako",
+      "Club": ""
+    },
+    {
+      "Id": 331,
+      "Name": "虞美人",
+      "Nickname": [
+        "Kokuriko",
+        "コクリコ",
+        "虞美人",
+        "雛罌粟",
+        "코쿠리코"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Unreleased/Kokuriko.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Kokuriko_Icon.png"
+      ],
+      "School": "Hyakkiyako",
+      "Club": "Nature's Beauty Club"
+    },
+    {
+      "Id": 321,
+      "Name": "棕榈",
+      "Nickname": [
+        "Shuro",
+        "シュロ",
+        "修罗",
+        "棕榈",
+        "棕櫚",
+        "수로"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Unreleased/Shuro.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Shuro_Icon.png"
+      ],
+      "School": "Hyakkiyako",
+      "Club": "Nature's Beauty Club"
+    },
+    {
+      "Id": 322,
+      "Name": "新",
+      "Nickname": [
+        "Arata",
+        "アラタ",
+        "新",
+        "아라타"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Unreleased/Arata.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Arata_Icon.png"
+      ],
+      "School": "Hyakkiyako",
+      "Club": "Street Ghost Troupe"
+    },
+    {
+      "Id": 270,
+      "Name": "海",
+      "Nickname": [
+        "Kai",
+        "カイ",
+        "廻",
+        "海",
+        "誡",
+        "카이"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Unreleased/Kai.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Kai_Icon.png"
+      ],
+      "School": "Shanhaijing",
+      "Club": "Seven Prisoners"
+    },
+    {
+      "Id": 390,
+      "Name": "辉夜",
+      "Nickname": [
+        "Kaguya",
+        "kaguya",
+        "カグヤ",
+        "輝夜",
+        "辉夜",
+        "카구야"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Unreleased/Kaguya.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Kaguya_Icon.png",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Kaguya_Icon_Var_2.png",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Kaguya_Masked_Icon.png"
+      ],
+      "School": "Shanhaijing",
+      "Club": "Peking Opera Club"
+    },
+    {
+      "Id": 964,
+      "Name": "雪乃",
+      "Nickname": [
+        "Yukino",
+        "ユキノ",
+        "雪乃",
+        "유키노"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Unreleased/Yukino.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Yukino_Icon.png"
+      ],
+      "School": "SRT",
+      "Club": "FOX Platoon"
+    },
+    {
+      "Id": 165,
+      "Name": "舞",
+      "Nickname": [
+        "Mai",
+        "マイ",
+        "舞",
+        "麦",
+        "麻衣",
+        "마이"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Unreleased/Mai.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Mai_Icon.png"
+      ],
+      "School": "Kronos",
+      "Club": "Kronos News Club"
+    },
+    {
+      "Id": 193,
+      "Name": "诗乃",
+      "Nickname": [
+        "Shinon",
+        "シノン",
+        "志乃",
+        "詩乃",
+        "诗乃",
+        "시논"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Unreleased/Shinon.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Shinon_Icon.png"
+      ],
+      "School": "Kronos",
+      "Club": "Kronos News Club"
+    },
+    {
+      "Id": 385,
+      "Name": "明美",
+      "Nickname": [
+        "Akemi",
+        "アケミ",
+        "姐贵",
+        "明美",
+        "아케미"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Unreleased/Akemi.webp"
+      ],
+      "School": "",
+      "Club": "Seven Prisoners"
+    },
+    {
+      "Id": 367,
+      "Name": "周防",
+      "Nickname": [
+        "Suou",
+        "suou",
+        "スオウ",
+        "周防",
+        "苏芳",
+        "蘇芳",
+        "수오"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Unreleased/suou.webp"
+      ],
+      "School": "Highlander",
+      "Club": "Central Control Center"
+    },
+    {
+      "Id": 372,
+      "Name": "纺",
+      "Nickname": [
+        "Tsumugi",
+        "ツムギ",
+        "䌷",
+        "紬",
+        "纺",
+        "츠무기"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Unreleased/Sumugi.webp"
+      ],
+      "School": "Wild Hunt Academy of Arts",
+      "Club": ""
+    },
+    {
+      "Id": 253,
+      "Name": "晶",
+      "Nickname": [
+        "Akira",
+        "アキラ",
+        "晶",
+        "아키라"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Unreleased/Akira.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Akira_Icon.png",
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Unreleased/清澄 晶_制服.png"
+      ],
+      "School": "WildHunt",
+      "Club": "Seven Prisoners"
+    },
+    {
+      "Id": 170,
+      "Name": "贝阿朵莉切",
+      "Nickname": [
+        "Beatrice",
+        "ベアトリーチェ",
+        "貝阿朵莉切",
+        "贝阿朵莉切",
+        "베아트리체"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Beatrice.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Beatrice_Icon.png",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Beatrice_Ascended_Icon.png"
+      ],
+      "School": "Gematria",
+      "Club": "Gematria"
+    },
+    {
+      "Id": 125,
+      "Name": "黑服",
+      "Nickname": [
+        "Black Suit",
+        "Kurofuku",
+        "黑服",
+        "黒服",
+        "흑복"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kurofuku.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Black_Suit_Icon.png",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Black_Suit_Icon_2.png"
+      ],
+      "School": "Gematria",
+      "Club": "Gematria"
+    },
+    {
+      "Id": 919,
+      "Name": "戈尔孔达&印花釉法",
+      "Nickname": [
+        "Golconde&Decalcomanie",
+        "ゴルコンダ&デカルコマニー",
+        "戈尔孔达&印花釉法",
+        "戈爾孔達&印花釉法",
+        "골콘다&데칼코마니"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Golconde&Decalcomanie.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Golconde_Icon.png",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Decalcomanie_Icon.png"
+      ],
+      "School": "Gematria",
+      "Club": "Gematria"
+    },
+    {
+      "Id": 205,
+      "Name": "弗朗西斯",
+      "Nickname": [
+        "Francis",
+        "フランシス",
+        "弗朗西斯",
+        "프란시스"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Francis.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Francis_Icon.png"
+      ],
+      "School": "Gematria",
+      "Club": "Gematria"
+    },
+    {
+      "Id": 164,
+      "Name": "巨匠",
+      "Nickname": [
+        "Maestro",
+        "マエストロ",
+        "巨匠",
+        "마에스트로"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Maestro.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Maestro_Icon.png",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Maestro_Icon_2.png"
+      ],
+      "School": "Gematria",
+      "Club": "Gematria"
+    },
+    {
+      "Id": 272,
+      "Name": "普雷纳帕特斯",
+      "Nickname": [
+        "Phrenapates",
+        "プレナパテス",
+        "普雷纳帕特斯",
+        "誘騙者",
+        "프레나파테스"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Phrenapates.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Phrenapates_Icon.png"
+      ],
+      "School": "",
+      "Club": ""
+    },
+    {
+      "Id": 247,
+      "Name": "无名祭司",
+      "Nickname": [
+        "Nameless Priests",
+        "Nameless_Priests",
+        "无名祭司",
+        "無名の司祭",
+        "無名祭司",
+        "무명의 사제"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Nameless_Priests.webp"
+      ],
+      "School": "",
+      "Club": ""
+    },
+    {
+      "Id": 224,
+      "Name": "钢盔团",
+      "Nickname": [
+        "Helmet",
+        "Sukeban",
+        "ヘルメット団",
+        "不良学生",
+        "不良少女",
+        "鋼盔團",
+        "钢盔团",
+        "헬멧단"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Unreleased/Helmet.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Unreleased/Helmet_2.webp"
+      ],
+      "School": "Sukeban",
+      "Club": "Helmet Gang"
+    },
+    {
+      "Id": 188,
+      "Name": "女混混",
+      "Nickname": [
+        "Sukeban",
+        "Thug",
+        "スケバン",
+        "不良学生",
+        "不良少女",
+        "女混混",
+        "불량"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Unreleased/Sukeban.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Unreleased/Sukeban2.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Unreleased/Sukeban3.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Unreleased/Sukeban4.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Unreleased/Sukeban5.webp"
+      ],
+      "School": "Sukeban",
+      "Club": "Sukeban"
+    },
+    {
+      "Id": 147,
+      "Name": "寿司人",
+      "Nickname": [
+        "Kaitenger",
+        "カイテン",
+        "壽司人",
+        "寿司人",
+        "카이텐져"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Unreleased/Kaitenger.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Unreleased/Kaitenger2.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Unreleased/Kaitenger3.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Unreleased/Kaitenger4.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Unreleased/Kaitenger5.webp"
+      ],
+      "School": "Sukeban",
+      "Club": "Kaitenger"
+    },
+    {
+      "Id": 901,
+      "Name": "其他学生",
+      "Nickname": [
+        "Student",
+        "其他学生",
+        "兼职佣兵学生",
+        "列车乘务员",
+        "奥德赛的兔女郎",
+        "學生",
+        "生徒",
+        "黑市组织成员",
+        "학생"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Unreleased/Student3.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Unreleased/Student4.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Unreleased/Student5.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Unreleased/Student6.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Unreleased/Student7.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Unreleased/Student8.webp"
+      ],
+      "School": "",
+      "Club": ""
+    },
+    {
+      "Id": 902,
+      "Name": "一般市民",
+      "Nickname": [
+        "Citizen",
+        "一般市民",
+        "市民",
+        "시민"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Citizen.webp"
+      ],
+      "School": "",
+      "Club": ""
+    },
+    {
+      "Id": 936,
+      "Name": "机器人",
+      "Nickname": [
+        "Robot",
+        "ロボ",
+        "机器人",
+        "機器人",
+        "로봇"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Robot.webp"
+      ],
+      "School": "",
+      "Club": ""
+    },
+    {
+      "Id": 201,
+      "Name": "凯撒PMC",
+      "Nickname": [
+        "Kaiser PMC",
+        "Kaiser_PMC",
+        "カイザーPMC",
+        "凯撒PMC",
+        "凱撒PMC",
+        "카이저 PMC"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kaiser_PMC.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Kaiser_PMC_Director_Icon.png",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Kaiser_PMC_General_Icon.png",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Kaiser_PMC_President_Icon.png"
+      ],
+      "School": "Kaiser",
+      "Club": "Kaiser"
+    },
+    {
+      "Id": 335,
+      "Name": "艾茵",
+      "Nickname": [
+        "Ain",
+        "Ein",
+        "アイン",
+        "无",
+        "艾茵",
+        "아인"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Ein.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Ein_Icon.png"
+      ],
+      "School": "",
+      "Club": ""
+    },
+    {
+      "Id": 336,
+      "Name": "奥茹",
+      "Nickname": [
+        "Aur",
+        "Ohr",
+        "オウル",
+        "光",
+        "奥茹",
+        "오르"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Ohr.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Ohr_Icon.png"
+      ],
+      "School": "",
+      "Club": ""
+    },
+    {
+      "Id": 337,
+      "Name": "索芙",
+      "Nickname": [
+        "Sof",
+        "Soph",
+        "ソフ",
+        "索芙",
+        "限",
+        "소프"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Sof.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Sof_Icon.png"
+      ],
+      "School": "",
+      "Club": ""
+    },
+    {
+      "Id": 295,
+      "Name": "比纳",
+      "Nickname": [
+        "Binah",
+        "ビナー",
+        "大蛇",
+        "比纳",
+        "薇娜",
+        "비나"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Binah.webp",
+        "https://schaledb.com/images/raid/icon/Icon_Binah.png",
+        "https://schaledb.com/images/raid/icon/Icon_Binah_Colour.png"
+      ],
+      "School": "",
+      "Club": ""
+    },
+    {
+      "Id": 296,
+      "Name": "凯赛德",
+      "Nickname": [
+        "Chesed",
+        "ケセド",
+        "凯赛德",
+        "凱賽德",
+        "球",
+        "헤세드"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Chesed.webp",
+        "https://schaledb.com/images/raid/icon/Icon_Chesed.png",
+        "https://schaledb.com/images/raid/icon/Icon_Chesed_Colour.png"
+      ],
+      "School": "",
+      "Club": ""
+    },
+    {
+      "Id": 306,
+      "Name": "白&黑",
+      "Nickname": [
+        "Shirokuro",
+        "シロ＆クロ",
+        "白&黑",
+        "黑白",
+        "시로 & 쿠로"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Shirokuro.webp",
+        "https://schaledb.com/images/raid/icon/Icon_Shirokuro.png",
+        "https://schaledb.com/images/raid/icon/Icon_ShiroKuro_Colour.png"
+      ],
+      "School": "",
+      "Club": ""
+    },
+    {
+      "Id": 328,
+      "Name": "希罗尼穆斯",
+      "Nickname": [
+        "Hieronymus",
+        "ヒエロニムス",
+        "主教",
+        "希罗尼穆斯",
+        "教皇",
+        "耶羅尼姆斯",
+        "예로니무스"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Hieronymus.webp",
+        "https://schaledb.com/images/raid/icon/Icon_Hieronymus.png",
+        "https://schaledb.com/images/raid/icon/Icon_Hieronymus_Colour.png"
+      ],
+      "School": "",
+      "Club": ""
+    },
+    {
+      "Id": 305,
+      "Name": "KAITEN FX MK.0",
+      "Nickname": [
+        "KAITEN FX MK.0",
+        "KAITEN FX Mk.0",
+        "KaitenFxMk0",
+        "寿司人"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/KaitenFxMk0.webp",
+        "https://schaledb.com/images/raid/icon/Icon_KaitenFxMk0.png"
+      ],
+      "School": "",
+      "Club": ""
+    },
+    {
+      "Id": 307,
+      "Name": "佩洛洛基拉",
+      "Nickname": [
+        "Perorozilla",
+        "ペロロジラ",
+        "佩洛洛基拉",
+        "鸡斯拉",
+        "페로로지라"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Perorozilla.webp",
+        "https://schaledb.com/images/raid/icon/Icon_Perorozilla.png",
+        "https://schaledb.com/images/raid/icon/Icon_Perorozilla_Colour.png"
+      ],
+      "School": "",
+      "Club": ""
+    },
+    {
+      "Id": 297,
+      "Name": "霍德",
+      "Nickname": [
+        "HOD",
+        "ホド",
+        "霍德",
+        "호드"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/HOD.webp",
+        "https://schaledb.com/images/raid/icon/Icon_HOD.png",
+        "https://schaledb.com/images/raid/icon/Icon_HOD_Colour.png"
+      ],
+      "School": "",
+      "Club": ""
+    },
+    {
+      "Id": 329,
+      "Name": "戈兹",
+      "Nickname": [
+        "Goz",
+        "ゴズ",
+        "戈兹",
+        "高茲",
+        "고즈"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Goz.webp",
+        "https://schaledb.com/images/raid/icon/Icon_Goz.png"
+      ],
+      "School": "",
+      "Club": ""
+    },
+    {
+      "Id": 330,
+      "Name": "格里高利",
+      "Nickname": [
+        "Gregorius",
+        "グレゴリオ",
+        "格里高利",
+        "그레고리오"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Gregorius.webp",
+        "https://schaledb.com/images/raid/icon/Icon_EN0005.png"
+      ],
+      "School": "",
+      "Club": ""
+    },
+    {
+      "Id": 333,
+      "Name": "猫鬼黑影",
+      "Nickname": [
+        "Kurokage",
+        "クロカゲ",
+        "猫鬼黑影",
+        "貓鬼黑影",
+        "쿠로카게"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kurokage.webp",
+        "https://schaledb.com/images/raid/icon/Icon_EN0006.png"
+      ],
+      "School": "",
+      "Club": ""
+    },
+    {
+      "Id": 209,
+      "Name": "联邦学生会学生",
+      "Nickname": [
+        "Schale Student",
+        "Schale1",
+        "联邦学生会学生",
+        "聯邦學生會學生",
+        "連邦生徒会生徒",
+        "슈레일 학생"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Unreleased/Schale1.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Unreleased/Schale2.webp"
+      ],
+      "School": "SCHALE",
+      "Club": "General Student Council"
+    },
+    {
+      "Id": 221,
+      "Name": "格赫娜学生",
+      "Nickname": [
+        "Gehenna",
+        "Gehenna Student",
+        "ゲヘナ生徒",
+        "格赫娜学生",
+        "格赫娜學生",
+        "게헨나 학생"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Unreleased/Gehenna4.webp"
+      ],
+      "School": "Gehenna",
+      "Club": ""
+    },
+    {
+      "Id": 222,
+      "Name": "万魔殿成员",
+      "Nickname": [
+        "Gehenna",
+        "Pandemonium Society Member",
+        "万魔殿のメンバー",
+        "万魔殿成员",
+        "萬魔殿成員",
+        "판데몬션 사회원"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Unreleased/Gehenna2.webp"
+      ],
+      "School": "Gehenna",
+      "Club": "PandemoniumSociety"
+    },
+    {
+      "Id": 226,
+      "Name": "风纪委员",
+      "Nickname": [
+        "Gehenna",
+        "Prefect Team Member",
+        "風紀委員",
+        "风纪委员",
+        "페리페트 팀 멤버"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Unreleased/Gehenna1.webp"
+      ],
+      "School": "Gehenna",
+      "Club": "Fuuki"
+    },
+    {
+      "Id": 191,
+      "Name": "温泉开发部部员",
+      "Nickname": [
+        "Gehenna",
+        "Hot Springs Department Member",
+        "温泉开发部部员",
+        "温泉部の部員",
+        "溫泉開發部部員",
+        "온천 개발부 멤버"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Unreleased/Gehenna5.webp"
+      ],
+      "School": "Gehenna",
+      "Club": "HotSpringsDepartment"
+    },
+    {
+      "Id": 218,
+      "Name": "救急医学部部员",
+      "Nickname": [
+        "Gehenna",
+        "Medical Emergency Club Member",
+        "救急医学部の部員",
+        "救急医学部部员",
+        "救急醫學部部員",
+        "응급 의학부 멤버"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Unreleased/Gehenna3.webp"
+      ],
+      "School": "Gehenna",
+      "Club": "Emergentology"
+    },
+    {
+      "Id": 248,
+      "Name": "千禧学生",
+      "Nickname": [
+        "Millennium",
+        "Millennium Student",
+        "ミレニアム生徒",
+        "千禧学生",
+        "千禧學生",
+        "밀레니엄 학생"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Unreleased/Millennium1.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Unreleased/Millennium2.webp"
+      ],
+      "School": "Millennium",
+      "Club": ""
+    },
+    {
+      "Id": 219,
+      "Name": "圣三一学生",
+      "Nickname": [
+        "Trinity",
+        "Trinity Student",
+        "トリニティ生徒",
+        "修女会成员",
+        "圣三一学生",
+        "正义实现委员会部员",
+        "聖三一學生",
+        "茶话会成员",
+        "트리니티 학생"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Unreleased/Trinity2.webp"
+      ],
+      "School": "Trinity",
+      "Club": ""
+    },
+    {
+      "Id": 223,
+      "Name": "茶话会成员",
+      "Nickname": [
+        "Tea Party Member",
+        "Trinity",
+        "ティーパーティーのメンバー",
+        "茶話會成員",
+        "茶话会成员",
+        "차회의 멤버"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Unreleased/Trinity4.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Unreleased/Trinity5.webp"
+      ],
+      "School": "Trinity",
+      "Club": "TeaParty"
+    },
+    {
+      "Id": 220,
+      "Name": "修女会成员",
+      "Nickname": [
+        "The Sisterhood Member",
+        "Trinity",
+        "シスターフッドのメンバー",
+        "修女会成员",
+        "修女會成員",
+        "수녀회 멤버"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Unreleased/Trinity3.webp"
+      ],
+      "School": "Trinity",
+      "Club": "SisterHood"
+    },
+    {
+      "Id": 162,
+      "Name": "正义实现委员会部员",
+      "Nickname": [
+        "Justice Task Force Member",
+        "Trinity",
+        "杂鱼酱",
+        "正义实现委员会部员",
+        "正義実現委員会部員",
+        "正義實現委員會部員",
+        "정의 임무 팀 멤버"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Unreleased/Trinity1.webp"
+      ],
+      "School": "Trinity",
+      "Club": "Justice"
+    },
+    {
+      "Id": 912,
+      "Name": "阿里乌斯学生",
+      "Nickname": [
+        "Arius",
+        "Arius Student",
+        "アリウスの生徒",
+        "阿里乌斯学生",
+        "阿里烏斯學生",
+        "아리우스 학생"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Unreleased/Student2.webp"
+      ],
+      "School": "Arius",
+      "Club": ""
+    },
+    {
+      "Id": 323,
+      "Name": "百鬼夜行学生",
+      "Nickname": [
+        "Hyakkiyako",
+        "Hyakkiyako Student",
+        "百鬼夜行学生",
+        "百鬼夜行學生",
+        "百鬼夜行生徒",
+        "백귀야행 학생"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Unreleased/Hyakkiyako1.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Unreleased/Hyakkiyako2.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Unreleased/Hyakkiyako3.webp"
+      ],
+      "School": "Hyakkiyako",
+      "Club": ""
+    },
+    {
+      "Id": 231,
+      "Name": "魑魅一座部员",
+      "Nickname": [
+        "Hyakkiyako",
+        "Street Ghost Troupe Member",
+        "魑魅一座の部員",
+        "魑魅一座部员",
+        "魑魅一座部員",
+        "귀멸 한 명의 멤버"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Unreleased/Hyakkiyako4.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Unreleased/Hyakkiyako5.webp"
+      ],
+      "School": "Hyakkiyako",
+      "Club": "Street Ghost Troupe"
+    },
+    {
+      "Id": 363,
+      "Name": "人力车学生",
+      "Nickname": [
+        "Hyakkiyako",
+        "Rickshaw Students",
+        "人力車の生徒",
+        "人力車學生",
+        "人力车学生",
+        "인력차 학생"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Unreleased/Hyakkiyako6.webp"
+      ],
+      "School": "Hyakkiyako",
+      "Club": ""
+    },
+    {
+      "Id": 326,
+      "Name": "山海经学生",
+      "Nickname": [
+        "Shanhaijing",
+        "Shanhaijing Student",
+        "山海経生徒",
+        "山海經學生",
+        "山海经学生",
+        "산해경 학생"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Unreleased/Shanhaijing1.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Unreleased/Shanhaijing2.webp"
+      ],
+      "School": "Shanhaijing",
+      "Club": ""
+    },
+    {
+      "Id": 204,
+      "Name": "玄龙门成员",
+      "Nickname": [
+        "Genryumon Member",
+        "Shanhaijing",
+        "Xuanlong Office Member",
+        "玄龍門のメンバー",
+        "玄龍門成員",
+        "玄龙门成员",
+        "현룡문 멤버"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Unreleased/Shanhaijing4.webp"
+      ],
+      "School": "Shanhaijing",
+      "Club": "Genryumon"
+    },
+    {
+      "Id": 263,
+      "Name": "玄武商会成员",
+      "Nickname": [
+        "Black Tortoise Promenade Member",
+        "Shanhaijing",
+        "Xuanwu Merchant Association Member",
+        "玄武商会成员",
+        "玄武商會成員",
+        "黒亀商会のメンバー",
+        "흑거미 홍보 멤버"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Unreleased/Shanhaijing3.webp"
+      ],
+      "School": "Shanhaijing",
+      "Club": "BlackTortoisePromenade"
+    },
+    {
+      "Id": 392,
+      "Name": "京剧部员",
+      "Nickname": [
+        "Beijing Opera Club Member",
+        "Shanhaijing",
+        "京剧部员",
+        "京劇部員",
+        "베이징 오페라 클럽 멤버"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Unreleased/Shanhaijing5.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Unreleased/Shanhaijing6.webp"
+      ],
+      "School": "Shanhaijing",
+      "Club": "Peking Opera Club"
+    },
+    {
+      "Id": 234,
+      "Name": "劳务部部员",
+      "Nickname": [
+        "Labor Party Member",
+        "RedWinter",
+        "劳务部部员",
+        "勞務部成員",
+        "工務部の部員",
+        "노동당 멤버"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Unreleased/RedWinter1.webp"
+      ],
+      "School": "RedWinter",
+      "Club": "LaborParty"
+    },
+    {
+      "Id": 199,
+      "Name": "红冬亲卫队成员",
+      "Nickname": [
+        "RedWinter",
+        "State Guard",
+        "レッドウィンターの親衛隊",
+        "紅冬親衛隊成員",
+        "红冬亲卫队成员",
+        "레드윈터 경호대 멤버"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Unreleased/RedWinter2.webp"
+      ],
+      "School": "RedWinter",
+      "Club": "RedwinterSecretary"
+    },
+    {
+      "Id": 200,
+      "Name": "瓦尔基里学生",
+      "Nickname": [
+        "Valkyrie",
+        "Valkyrie Student",
+        "ヴァルキューレの生徒",
+        "女武神學生",
+        "瓦尔基里学生",
+        "발키리 학생"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Unreleased/Student.webp"
+      ],
+      "School": "Valkyrie",
+      "Club": "anzenkyoku"
+    },
+    {
+      "Id": 10000,
+      "Name": "阿露",
+      "Nickname": [
+        "Aru",
+        "アル",
+        "亚琉",
+        "亚瑠",
+        "亞瑠",
+        "啊露",
+        "啊鲁",
+        "爱露",
+        "社长",
+        "阿露",
+        "阿鲁",
+        "아루"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/10000.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Aru_Icon.png"
+      ],
+      "School": "Gehenna",
+      "Club": "Kohshinjo68"
+    },
+    {
+      "Id": 10001,
+      "Name": "艾米",
+      "Nickname": [
+        "Eimi",
+        "エイミ",
+        "咏美",
+        "大奶奶",
+        "拉链",
+        "艾米",
+        "英美",
+        "에이미"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/10001.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Eimi_Icon.png"
+      ],
+      "School": "Millennium",
+      "Club": "SPTF"
+    },
+    {
+      "Id": 10002,
+      "Name": "晴奈",
+      "Nickname": [
+        "Haruna",
+        "ハルナ",
+        "春奈",
+        "晴奈",
+        "神秘狙",
+        "美食狙",
+        "羽榴奈",
+        "羽留奈",
+        "하루나"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/10002.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Haruna_Icon.png"
+      ],
+      "School": "Gehenna",
+      "Club": "GourmetClub"
+    },
+    {
+      "Id": 10003,
+      "Name": "日富美",
+      "Nickname": [
+        "123",
+        "Hifumi",
+        "ヒフミ",
+        "一二三",
+        "啊哈哈",
+        "悍匪头子",
+        "日富美",
+        "日步美",
+        "浮士德",
+        "鸡妹",
+        "히후미"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/10003.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Hifumi_Icon.png",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Hifumi_Robber_Icon.png"
+      ],
+      "School": "Trinity",
+      "Club": "RemedialClass"
+    },
+    {
+      "Id": 10004,
+      "Name": "日奈",
+      "Nickname": [
+        "Hina",
+        "ヒナ",
+        "委员长",
+        "日奈",
+        "老婆",
+        "阳奈",
+        "陽奈",
+        "雏",
+        "魔王",
+        "히나"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/10004.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Hina_Icon.png",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Hina_Nightwear_Icon.png"
+      ],
+      "School": "Gehenna",
+      "Club": "Fuuki"
+    },
+    {
+      "Id": 10005,
+      "Name": "星野",
+      "Nickname": [
+        "Hoshino",
+        "ホシノ",
+        "大叔",
+        "星乃",
+        "星野",
+        "粉毛",
+        "호시노"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/10005.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Unreleased/小鸟游 星野_昔日.png",
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Unreleased/Hoshino.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Unreleased/Hoshino_Terror.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Hoshino_Icon.png",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Hoshino_Robber_Icon.png",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Hoshino Winter Icon.png"
+      ],
+      "School": "Abydos",
+      "Club": "Countermeasure"
+    },
+    {
+      "Id": 10006,
+      "Name": "伊织",
+      "Nickname": [
+        "Iori",
+        "イオリ",
+        "伊織",
+        "伊织",
+        "佐三枪",
+        "佐仓",
+        "이오리"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/10006.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Iori_Icon.png"
+      ],
+      "School": "Gehenna",
+      "Club": "Fuuki"
+    },
+    {
+      "Id": 10007,
+      "Name": "真纪",
+      "Nickname": [
+        "Maki",
+        "マキ",
+        "兄弟",
+        "喷漆",
+        "大蛇克星",
+        "彩弹",
+        "彩蛋",
+        "涂鸦",
+        "真姬",
+        "真寄",
+        "真紀",
+        "真纪",
+        "真纪老祖",
+        "마키"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/10007.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Unreleased/小涂 真纪_睡衣.png",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Maki_Icon.png"
+      ],
+      "School": "Millennium",
+      "Club": "Veritas"
+    },
+    {
+      "Id": 10008,
+      "Name": "妮禄",
+      "Nickname": [
+        "Neru",
+        "ネル",
+        "不良",
+        "妮禄",
+        "妮露",
+        "宁瑠",
+        "寧瑠",
+        "尼禄",
+        "尼露",
+        "네루"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/10008.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Neru_Icon.png"
+      ],
+      "School": "Millennium",
+      "Club": "CleanNClearing"
+    },
+    {
+      "Id": 10009,
+      "Name": "泉",
+      "Nickname": [
+        "Izumi",
+        "イズミ",
+        "汉堡",
+        "汉堡妹",
+        "泉",
+        "老八",
+        "이즈미"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/10009.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Izumi_Icon.png"
+      ],
+      "School": "Gehenna",
+      "Club": "GourmetClub"
+    },
+    {
+      "Id": 10010,
+      "Name": "白子",
+      "Nickname": [
+        "Shiroko",
+        "bank",
+        "xcw",
+        "シロコ",
+        "小仓唯",
+        "抢银行",
+        "白子",
+        "시로코"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/10010.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Shiroko_Icon.png",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Shiroko_Robber_Icon.png"
+      ],
+      "School": "Abydos",
+      "Club": "Countermeasure"
+    },
+    {
+      "Id": 10011,
+      "Name": "瞬",
+      "Nickname": [
+        "Shun",
+        "シュン",
+        "大瞬",
+        "教官",
+        "旬",
+        "梅花狙",
+        "瞬",
+        "舜",
+        "슌"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/10011.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Shun_Icon.png"
+      ],
+      "School": "Shanhaijing",
+      "Club": "Meihuayuan"
+    },
+    {
+      "Id": 10012,
+      "Name": "堇",
+      "Nickname": [
+        "Sumire",
+        "スミレ",
+        "堇",
+        "运动妹",
+        "运动部长",
+        "스미레"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/10012.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Sumire_Icon.png"
+      ],
+      "School": "Millennium",
+      "Club": "TrainingClub"
+    },
+    {
+      "Id": 10013,
+      "Name": "鹤城",
+      "Nickname": [
+        "Tsurugi",
+        "ツルギ",
+        "弦生",
+        "颜艺",
+        "鹤城",
+        "츠루기"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/10013.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Tsurugi_Icon.png"
+      ],
+      "School": "Trinity",
+      "Club": "Justice"
+    },
+    {
+      "Id": 13000,
+      "Name": "茜",
+      "Nickname": [
+        "Akane",
+        "アカネ",
+        "朱音",
+        "破甲女仆",
+        "破防女仆",
+        "茜",
+        "아카네"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/13000.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Akane_Icon.png",
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Unreleased/室笠 茜_校服.png"
+      ],
+      "School": "Millennium",
+      "Club": "CleanNClearing"
+    },
+    {
+      "Id": 13001,
+      "Name": "千世",
+      "Nickname": [
+        "Chise",
+        "チセ",
+        "千世",
+        "巫女",
+        "知世",
+        "芝士",
+        "雪女",
+        "치세"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/13001.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Chise_Icon.png"
+      ],
+      "School": "Hyakkiyako",
+      "Club": "Onmyobu"
+    },
+    {
+      "Id": 13002,
+      "Name": "明里",
+      "Nickname": [
+        "Akari",
+        "WTM",
+        "アカリ",
+        "亚伽里",
+        "亞伽里",
+        "吃货",
+        "明里",
+        "朱里",
+        "牛牛",
+        "아카리"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/13002.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Akari_Icon.png"
+      ],
+      "School": "Gehenna",
+      "Club": "GourmetClub"
+    },
+    {
+      "Id": 13003,
+      "Name": "莲见",
+      "Nickname": [
+        "Hasumi",
+        "ハスミ",
+        "莲实",
+        "莲见",
+        "蓮實",
+        "하스미"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/13003.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Hasumi_Icon.png"
+      ],
+      "School": "Trinity",
+      "Club": "Justice"
+    },
+    {
+      "Id": 13004,
+      "Name": "野宫",
+      "Nickname": [
+        "Nonomi",
+        "nnm",
+        "ノノミ",
+        "富婆",
+        "机枪妹",
+        "野乃美",
+        "野宫",
+        "노노미"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/13004.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Nonomi_Icon.png",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Nonomi_Robber_Icon.png",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Nonomi Wounded Icon.png",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Nonomi Winter Icon.png"
+      ],
+      "School": "Abydos",
+      "Club": "Countermeasure"
+    },
+    {
+      "Id": 13005,
+      "Name": "佳代子",
+      "Nickname": [
+        "Kayoko",
+        "カヨコ",
+        "佳世子",
+        "佳代子",
+        "恐惧妹",
+        "恐惧姐",
+        "恐惧枪",
+        "카요코"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/13005.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Kayoko_Icon.png",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Kayoko_Ark_Uniform_Icon.png"
+      ],
+      "School": "Gehenna",
+      "Club": "Kohshinjo68"
+    },
+    {
+      "Id": 13006,
+      "Name": "睦月",
+      "Nickname": [
+        "Mutsuki",
+        "ムツキ",
+        "加州女孩",
+        "地雷",
+        "地雷妹",
+        "大头",
+        "小恶魔",
+        "无月",
+        "無月",
+        "睦月",
+        "무츠키"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/13006.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Mutsuki_Icon.png"
+      ],
+      "School": "Gehenna",
+      "Club": "Kohshinjo68"
+    },
+    {
+      "Id": 13007,
+      "Name": "纯子",
+      "Nickname": [
+        "Junko",
+        "ジュンコ",
+        "丸子",
+        "小火龙",
+        "淳子",
+        "纯子",
+        "준코"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/13007.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Junko_Icon.png"
+      ],
+      "School": "Gehenna",
+      "Club": "GourmetClub"
+    },
+    {
+      "Id": 13008,
+      "Name": "芹香",
+      "Nickname": [
+        "Serika",
+        "セリカ",
+        "猫猫",
+        "芹香",
+        "茜香",
+        "黑猫",
+        "세리카"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/13008.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Serika_Icon.png",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Serika_Shibaseki_Icon.png",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Serika_Robber_Icon.png"
+      ],
+      "School": "Abydos",
+      "Club": "Countermeasure"
+    },
+    {
+      "Id": 13009,
+      "Name": "椿",
+      "Nickname": [
+        "Tsubaki",
+        "ツバキ",
+        "椿",
+        "狗盾",
+        "神秘T",
+        "神秘坦",
+        "鬼坦",
+        "츠바키"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/13009.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Tsubaki_Icon.png"
+      ],
+      "School": "Hyakkiyako",
+      "Club": "Shugyobu"
+    },
+    {
+      "Id": 13010,
+      "Name": "优香",
+      "Nickname": [
+        "100kg",
+        "Yuuka",
+        "ユウカ",
+        "优华",
+        "优香",
+        "優香",
+        "半包人",
+        "妈妈",
+        "没包人",
+        "祖冲之",
+        "管账婆",
+        "邮箱",
+        "阻冲之",
+        "유우카",
+        "📪",
+        "📮"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/13010.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Yuuka_Icon.png",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Yuuka_Ark_Uniform_Icon.png"
+      ],
+      "School": "Millennium",
+      "Club": "TheSeminar"
+    },
+    {
+      "Id": 16000,
+      "Name": "遥香",
+      "Nickname": [
+        "Haruka",
+        "ハルカ",
+        "德棍",
+        "春香",
+        "遙香",
+        "遥香",
+        "하루카"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/16000.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Haruka_Icon.png"
+      ],
+      "School": "Gehenna",
+      "Club": "Kohshinjo68"
+    },
+    {
+      "Id": 16001,
+      "Name": "明日奈",
+      "Nickname": [
+        "Asuna",
+        "アスナ",
+        "亚丝娜",
+        "明日奈",
+        "아스나"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/16001.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Asuna_Icon.png"
+      ],
+      "School": "Millennium",
+      "Club": "CleanNClearing"
+    },
+    {
+      "Id": 16002,
+      "Name": "小鸟",
+      "Nickname": [
+        "Kotori",
+        "コトリ",
+        "亚都梨",
+        "亞都梨",
+        "小鸟",
+        "琴里",
+        "盾妹",
+        "코토리"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/16002.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Kotori_Icon.png"
+      ],
+      "School": "Millennium",
+      "Club": "Engineer"
+    },
+    {
+      "Id": 16003,
+      "Name": "铃美",
+      "Nickname": [
+        "Suzumi",
+        "スズミ",
+        "鈴美",
+        "铃美",
+        "闪光弹",
+        "스즈미"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/16003.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Suzumi_Icon.png"
+      ],
+      "School": "Trinity",
+      "Club": "TrinityVigilance"
+    },
+    {
+      "Id": 16004,
+      "Name": "菲娜",
+      "Nickname": [
+        "Pina",
+        "フィーナ",
+        "不死鸟",
+        "歌舞伎",
+        "菲娜",
+        "피나"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/16004.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Pina_Icon.png",
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Unreleased/朝比奈 菲娜_导游.png"
+      ],
+      "School": "Hyakkiyako",
+      "Club": "MatsuriOffice"
+    },
+    {
+      "Id": 20000,
+      "Name": "响",
+      "Nickname": [
+        "Hibiki",
+        "ヒビキ",
+        "响",
+        "迫击炮",
+        "響",
+        "히비키"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/20000.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Hibiki_Icon.png"
+      ],
+      "School": "Millennium",
+      "Club": "Engineer"
+    },
+    {
+      "Id": 20001,
+      "Name": "花凛",
+      "Nickname": [
+        "Karin",
+        "カリン",
+        "花凛",
+        "花梨",
+        "黑皮女仆",
+        "카린"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/20001.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Karin_Icon.png"
+      ],
+      "School": "Millennium",
+      "Club": "CleanNClearing"
+    },
+    {
+      "Id": 20002,
+      "Name": "纱绫",
+      "Nickname": [
+        "Saya",
+        "サヤ",
+        "沙耶",
+        "砂绫",
+        "纱绫",
+        "老鼠",
+        "鼠鼠",
+        "사야"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/20002.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Saya_Icon.png"
+      ],
+      "School": "Shanhaijing",
+      "Club": "Endanbou"
+    },
+    {
+      "Id": 23000,
+      "Name": "爱莉",
+      "Nickname": [
+        "Airi",
+        "アイリ",
+        "冰淇淋",
+        "冰激凌",
+        "愛莉",
+        "爱莉",
+        "薄荷巧克力",
+        "아이리"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/23000.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Airi_Icon.png",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Airi Killer Icon.png"
+      ],
+      "School": "Trinity",
+      "Club": "HoukagoDessert"
+    },
+    {
+      "Id": 23001,
+      "Name": "枫香",
+      "Nickname": [
+        "Fuuka",
+        "フウカ",
+        "料理妹",
+        "枫香",
+        "煮饭婆",
+        "風華",
+        "风华",
+        "风香",
+        "후우카"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/23001.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Fuuka_Icon.png",
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Unreleased/fuuka.png",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Fuuka_Casual_Icon.png"
+      ],
+      "School": "Gehenna",
+      "Club": "FoodService"
+    },
+    {
+      "Id": 23002,
+      "Name": "花江",
+      "Nickname": [
+        "Hanae",
+        "ハナエ",
+        "大护士",
+        "护士补",
+        "花江",
+        "花繪",
+        "花绘",
+        "하나에"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/23002.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Hanae_Icon.png",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Hanae_Cheerleader_Icon.png"
+      ],
+      "School": "Trinity",
+      "Club": "KnightsHospitaller"
+    },
+    {
+      "Id": 23003,
+      "Name": "晴",
+      "Nickname": [
+        "EMP",
+        "Hare",
+        "ハレ",
+        "小勾八",
+        "小钩八",
+        "晴",
+        "하레"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/23003.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Unreleased/小钩 晴_睡衣.png",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Hare_Icon.png"
+      ],
+      "School": "Millennium",
+      "Club": "Veritas"
+    },
+    {
+      "Id": 23004,
+      "Name": "歌原",
+      "Nickname": [
+        "Utaha",
+        "ウタハ",
+        "咏叶",
+        "歌原",
+        "炮台",
+        "詠葉",
+        "우타하"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/23004.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Utaha_Icon.png"
+      ],
+      "School": "Millennium",
+      "Club": "Engineer"
+    },
+    {
+      "Id": 23005,
+      "Name": "绫音",
+      "Nickname": [
+        "Ayane",
+        "アヤネ",
+        "眼镜娘",
+        "綾音",
+        "绫音",
+        "아야네"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/23005.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Ayane_Icon.png",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Ayane_Robber_Icon.png",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Ayane_Ark_Uniform_Icon.png",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Ayane Wounded Icon.png"
+      ],
+      "School": "Abydos",
+      "Club": "Countermeasure"
+    },
+    {
+      "Id": 26000,
+      "Name": "千夏",
+      "Nickname": [
+        "Chinatsu",
+        "チナツ",
+        "千夏",
+        "红裤袜",
+        "风纪补",
+        "치나츠"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/26000.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Chinatsu_Icon.png"
+      ],
+      "School": "Gehenna",
+      "Club": "Fuuki"
+    },
+    {
+      "Id": 26001,
+      "Name": "小玉",
+      "Nickname": [
+        "Kotama",
+        "コタマ",
+        "小玉",
+        "窃听器",
+        "코타마"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/26001.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Unreleased/音濑 小玉_睡衣.png",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Kotama_Icon.png"
+      ],
+      "School": "Millennium",
+      "Club": "Veritas"
+    },
+    {
+      "Id": 26002,
+      "Name": "朱莉",
+      "Nickname": [
+        "Juri",
+        "ジュリ",
+        "朱莉",
+        "毒锅",
+        "茱莉",
+        "주리"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/26002.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Juri_Icon.png"
+      ],
+      "School": "Gehenna",
+      "Club": "FoodService"
+    },
+    {
+      "Id": 26003,
+      "Name": "芹娜",
+      "Nickname": [
+        "Serina",
+        "セリナ",
+        "小护士",
+        "没裤裆",
+        "瀬里奈",
+        "芹奈",
+        "芹娜",
+        "세리나"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/26003.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Serina_Icon.png",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Serina_Nurse_Icon.png"
+      ],
+      "School": "Trinity",
+      "Club": "KnightsHospitaller"
+    },
+    {
+      "Id": 26004,
+      "Name": "志美子",
+      "Nickname": [
+        "Shimiko",
+        "シミコ",
+        "图书妹",
+        "志美子",
+        "眼镜娘",
+        "시미코"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/26004.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Shimiko_Icon.png",
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Unreleased/圆堂 志美子_魔法少女.png"
+      ],
+      "School": "Trinity",
+      "Club": "BookClub"
+    },
+    {
+      "Id": 26005,
+      "Name": "好美",
+      "Nickname": [
+        "Yoshimi",
+        "ヨシミ",
+        "喜美",
+        "好美",
+        "长身体",
+        "요시미"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/26005.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Yoshimi_Icon.png",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Yoshimi Mummy Icon.png"
+      ],
+      "School": "Trinity",
+      "Club": "HoukagoDessert"
+    },
+    {
+      "Id": 20003,
+      "Name": "真白",
+      "Nickname": [
+        "Mashiro",
+        "マシロ",
+        "真白",
+        "麻白",
+        "마시로"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/20003.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Mashiro_Icon.png"
+      ],
+      "School": "Trinity",
+      "Club": "Justice"
+    },
+    {
+      "Id": 23006,
+      "Name": "静子",
+      "Nickname": [
+        "Shizuko",
+        "シズコ",
+        "小车",
+        "摊车",
+        "老板娘",
+        "静子",
+        "靜子",
+        "餐车",
+        "시즈코"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/23006.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Shizuko_Icon.png"
+      ],
+      "School": "Hyakkiyako",
+      "Club": "MatsuriOffice"
+    },
+    {
+      "Id": 10014,
+      "Name": "泉奈",
+      "Nickname": [
+        "Izuna",
+        "イズナ",
+        "伊树菜",
+        "伊樹菜",
+        "小狐狸",
+        "忍忍",
+        "泉奈",
+        "이즈나"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/10014.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Izuna_Icon.png"
+      ],
+      "School": "Hyakkiyako",
+      "Club": "NinpoKenkyubu"
+    },
+    {
+      "Id": 10015,
+      "Name": "爱丽丝",
+      "Nickname": [
+        "Alice",
+        "Aris",
+        "Arisu",
+        "アリス",
+        "愛麗絲",
+        "爱丽丝",
+        "爱丽斯",
+        "아리스"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/10015.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Alice_Icon.png",
+        "https://BlueArcbox.github.io/resources/Avatars/Gamekee/749329.png"
+      ],
+      "School": "Millennium",
+      "Club": "GameDev"
+    },
+    {
+      "Id": 13011,
+      "Name": "桃井",
+      "Nickname": [
+        "Momoi",
+        "モモイ",
+        "小桃",
+        "桃井",
+        "粉猫",
+        "苦呀西",
+        "모모이"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/13011.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Momoi_Icon.png",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Momoi Winter Icon.png"
+      ],
+      "School": "Millennium",
+      "Club": "GameDev"
+    },
+    {
+      "Id": 26006,
+      "Name": "和香",
+      "Nickname": [
+        "Nodoka",
+        "ノドカ",
+        "偷窥狂",
+        "和香",
+        "望远镜",
+        "노도카"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/26006.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Nodoka_Icon.png"
+      ],
+      "School": "RedWinter",
+      "Club": "Class227"
+    },
+    {
+      "Id": 10016,
+      "Name": "绿",
+      "Nickname": [
+        "Midori",
+        "ミドリ",
+        "小绿",
+        "綠",
+        "绿",
+        "绿猫",
+        "翠",
+        "미도리"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/10016.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Midori_Icon.png",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Midori Winter Icon.png"
+      ],
+      "School": "Millennium",
+      "Club": "GameDev"
+    },
+    {
+      "Id": 10017,
+      "Name": "切里诺",
+      "Nickname": [
+        "Cherino",
+        "チェリノ",
+        "切里诺",
+        "斯大罗",
+        "斯大萝",
+        "洁利诺",
+        "洁莉诺",
+        "潔莉諾",
+        "胡子",
+        "雪罗",
+        "雪萝",
+        "체리노"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/10017.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Unreleased/连河 切里诺_original.png",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Cherino_Icon.png",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Cherino_Qipao_Icon.png"
+      ],
+      "School": "RedWinter",
+      "Club": "RedwinterSecretary"
+    },
+    {
+      "Id": 10018,
+      "Name": "柚子",
+      "Nickname": [
+        "UZQueen",
+        "Yuzu",
+        "ユズ",
+        "柚子",
+        "柚子橱",
+        "柚子炮",
+        "柜子",
+        "社恐",
+        "유즈"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/10018.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Yuzu_Box.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Yuzu_Icon.png"
+      ],
+      "School": "Millennium",
+      "Club": "GameDev"
+    },
+    {
+      "Id": 10019,
+      "Name": "梓",
+      "Nickname": [
+        "Azusa",
+        "アズサ",
+        "小梓",
+        "梓",
+        "아즈사"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/10019.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Azusa_Icon.png",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Azusa_Mask_Icon.png"
+      ],
+      "School": "Trinity",
+      "Club": "RemedialClass"
+    },
+    {
+      "Id": 23007,
+      "Name": "花子",
+      "Nickname": [
+        "Hanako",
+        "ハナコ",
+        "老司机",
+        "花子",
+        "하나코"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/23007.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Hanako_Icon.png",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Hanako_Ark_Uniform_Icon.png"
+      ],
+      "School": "Trinity",
+      "Club": "RemedialClass"
+    },
+    {
+      "Id": 10020,
+      "Name": "小春",
+      "Nickname": [
+        "Koharu",
+        "コハル",
+        "小春",
+        "涩涩",
+        "瑟瑟",
+        "色色",
+        "코하루"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/10020.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Koharu_Icon.png"
+      ],
+      "School": "Trinity",
+      "Club": "RemedialClass"
+    },
+    {
+      "Id": 10021,
+      "Name": "梓（泳装）",
+      "Nickname": [
+        "Azusa",
+        "Azusa (Swimsuit)",
+        "アズサ（水着）",
+        "梓（泳装）",
+        "梓（泳裝）",
+        "水梓",
+        "아즈사(수영복)"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/10021.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Azusa_Swimsuit_Icon.png"
+      ],
+      "School": "Trinity",
+      "Club": "RemedialClass"
+    },
+    {
+      "Id": 20004,
+      "Name": "真白（泳装）",
+      "Nickname": [
+        "Mashiro",
+        "Mashiro (Swimsuit)",
+        "マシロ（水着）",
+        "水白",
+        "真白（泳装）",
+        "麻白（泳裝）",
+        "마시로(수영복)"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/20004.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Mashiro_Swimsuit_Icon.png"
+      ],
+      "School": "Trinity",
+      "Club": "Justice"
+    },
+    {
+      "Id": 16005,
+      "Name": "鹤城（泳装）",
+      "Nickname": [
+        "Tsurugi",
+        "Tsurugi (Swimsuit)",
+        "ツルギ（水着）",
+        "弦生（泳裝）",
+        "水鹤城",
+        "鹤城（泳装）",
+        "츠루기(수영복)"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/16005.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Tsurugi_Swimsuit_Icon.png"
+      ],
+      "School": "Trinity",
+      "Club": "Justice"
+    },
+    {
+      "Id": 20005,
+      "Name": "日富美（泳装）",
+      "Nickname": [
+        "Hifumi",
+        "Hifumi (Swimsuit)",
+        "ヒフミ（水着）",
+        "十字军酱",
+        "日富美（泳装）",
+        "日步美（泳裝）",
+        "水富美",
+        "水鸡",
+        "히후미(수영복)"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/20005.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Hifumi_Swimsuit_Icon.png"
+      ],
+      "School": "Trinity",
+      "Club": "RemedialClass"
+    },
+    {
+      "Id": 10022,
+      "Name": "日奈（泳装）",
+      "Nickname": [
+        "Hina",
+        "Hina (Swimsuit)",
+        "ヒナ（水着）",
+        "日奈（泳装）",
+        "水hina",
+        "水魔",
+        "陽奈（泳裝）",
+        "히나(수영복)"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/10022.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Hina_Swimsuit_Icon.png"
+      ],
+      "School": "Gehenna",
+      "Club": "Fuuki"
+    },
+    {
+      "Id": 10023,
+      "Name": "伊织（泳装）",
+      "Nickname": [
+        "Iori",
+        "Iori (Swimsuit)",
+        "イオリ（水着）",
+        "伊織（泳裝）",
+        "伊织（泳装）",
+        "水佐仓",
+        "이오리(수영복)"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/10023.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Iori_Swimsuit_Icon.png"
+      ],
+      "School": "Gehenna",
+      "Club": "Fuuki"
+    },
+    {
+      "Id": 16006,
+      "Name": "泉（泳装）",
+      "Nickname": [
+        "Izumi",
+        "Izumi (Swimsuit)",
+        "イズミ（水着）",
+        "水汉堡",
+        "泉（泳装）",
+        "泉（泳裝）",
+        "이즈미(수영복)"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/16006.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Izumi_Swimsuit_Icon.png"
+      ],
+      "School": "Gehenna",
+      "Club": "GourmetClub"
+    },
+    {
+      "Id": 10024,
+      "Name": "白子（骑行服）",
+      "Nickname": [
+        "Shiroko",
+        "Shiroko (Cycling)",
+        "xcw",
+        "シロコ（ライディング）",
+        "小车唯",
+        "白子（單車）",
+        "白子（骑行服）",
+        "车白",
+        "骑白子",
+        "시로코(라이딩)"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/10024.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Shiroko_Riding_Icon.png"
+      ],
+      "School": "Abydos",
+      "Club": "Countermeasure"
+    },
+    {
+      "Id": 10025,
+      "Name": "瞬（幼女）",
+      "Nickname": [
+        "Shun",
+        "Shun (Small)",
+        "シュン（幼女）",
+        "同花瞬",
+        "同花舜",
+        "同花顺",
+        "小梅花",
+        "幼瞬",
+        "旬（幼女）",
+        "瞬（幼女）",
+        "铜花瞬",
+        "铜花舜",
+        "슌(어린이)"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/10025.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Shun_Young_Icon.png"
+      ],
+      "School": "Shanhaijing",
+      "Club": "Meihuayuan"
+    },
+    {
+      "Id": 13012,
+      "Name": "桐乃",
+      "Nickname": [
+        "Kirino",
+        "cr",
+        "キリノ",
+        "桐乃",
+        "警察坦",
+        "陈睿",
+        "키리노"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/13012.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Kirino_Icon.png"
+      ],
+      "School": "Valkyrie",
+      "Club": "anzenkyoku"
+    },
+    {
+      "Id": 20006,
+      "Name": "纱绫（私服）",
+      "Nickname": [
+        "Saya",
+        "Saya (Casual)",
+        "サヤ（私服）",
+        "沙耶（私服）",
+        "滑板沙耶",
+        "滑板纱绫",
+        "滑板鼠鼠",
+        "滑鼠",
+        "私服鼠",
+        "纱绫（私服）",
+        "사야(사복)"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/20006.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Saya_Casual_Icon.png"
+      ],
+      "School": "Shanhaijing",
+      "Club": "Endanbou"
+    },
+    {
+      "Id": 10026,
+      "Name": "妮禄（兔女郎）",
+      "Nickname": [
+        "Neru",
+        "Neru (Bunny)",
+        "ネル（バニーガール）",
+        "兔尼禄",
+        "妮禄（兔女郎）",
+        "寧瑠（兔女郎）",
+        "红兔",
+        "红兔女郎",
+        "네루(바니걸)"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/10026.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Neru_Bunny_Girl_Icon.png"
+      ],
+      "School": "Millennium",
+      "Club": "CleanNClearing"
+    },
+    {
+      "Id": 10027,
+      "Name": "花凛（兔女郎）",
+      "Nickname": [
+        "Karin",
+        "Karin (Bunny)",
+        "カリン（バニーガール）",
+        "兔花凛",
+        "花凛（兔女郎）",
+        "黑兔女郎",
+        "카린(바니걸)"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/10027.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Karin_Bunny_Girl_Icon.png"
+      ],
+      "School": "Millennium",
+      "Club": "CleanNClearing"
+    },
+    {
+      "Id": 10028,
+      "Name": "明日奈（兔女郎）",
+      "Nickname": [
+        "Asuna",
+        "Asuna (Bunny)",
+        "アスナ（バニーガール）",
+        "兔丝娜",
+        "兔斯娜",
+        "明日奈（兔女郎）",
+        "蓝兔女郎",
+        "아스나(바니걸)"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/10028.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Asuna_Bunny_Girl_Icon.png"
+      ],
+      "School": "Millennium",
+      "Club": "CleanNClearing"
+    },
+    {
+      "Id": 10029,
+      "Name": "夏",
+      "Nickname": [
+        "Natsu",
+        "ナツ",
+        "夏",
+        "夏老师",
+        "小夏",
+        "康娜",
+        "拉菲",
+        "나츠"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/10029.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Natsu_Icon.png",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Natsu Frankenstein Icon.png"
+      ],
+      "School": "Trinity",
+      "Club": "HoukagoDessert"
+    },
+    {
+      "Id": 23008,
+      "Name": "玛丽",
+      "Nickname": [
+        "Mari",
+        "マリー",
+        "玛丽",
+        "瑪麗",
+        "马丽",
+        "마리"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/23008.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Mari_Icon.png"
+      ],
+      "School": "Trinity",
+      "Club": "SisterHood"
+    },
+    {
+      "Id": 20007,
+      "Name": "初音未来",
+      "Nickname": [
+        "Hatsune Miku",
+        "Miku",
+        "初音ミク",
+        "初音未來",
+        "初音未来",
+        "하츠네 미쿠"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/20007.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Miku_Icon.png"
+      ],
+      "School": "ETC",
+      "Club": "EmptyClub"
+    },
+    {
+      "Id": 20008,
+      "Name": "亚子",
+      "Nickname": [
+        "Ako",
+        "アコ",
+        "亚子",
+        "亞子",
+        "爱犬",
+        "아코"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/20008.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Ako_Icon.png",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Ako_Ark_Uniform_Icon.png"
+      ],
+      "School": "Gehenna",
+      "Club": "Fuuki"
+    },
+    {
+      "Id": 10030,
+      "Name": "千夏（温泉）",
+      "Nickname": [
+        "Chinatsu",
+        "Chinatsu (Hot Spring)",
+        "チナツ（温泉）",
+        "千夏（温泉）",
+        "千夏（溫泉）",
+        "温夏",
+        "温泉夏",
+        "温泉针",
+        "치나츠(온천)"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/10030.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Chinatsu_Hot_Spring_Icon.png"
+      ],
+      "School": "Gehenna",
+      "Club": "Fuuki"
+    },
+    {
+      "Id": 16007,
+      "Name": "智惠",
+      "Nickname": [
+        "Tomoe",
+        "トモエ",
+        "巴",
+        "智惠",
+        "토모에"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/16007.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Tomoe_Icon.png"
+      ],
+      "School": "RedWinter",
+      "Club": "RedwinterSecretary"
+    },
+    {
+      "Id": 20009,
+      "Name": "切里诺（温泉）",
+      "Nickname": [
+        "Cherino",
+        "Cherino (Hot Spring)",
+        "チェリノ（温泉）",
+        "切里诺（温泉）",
+        "温大罗",
+        "温大萝",
+        "温泉罗",
+        "温泉萝",
+        "潔莉諾（溫泉）",
+        "肃清君",
+        "체리노(온천)"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/20009.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Cherino_Hot_Spring_Icon.png"
+      ],
+      "School": "RedWinter",
+      "Club": "RedwinterSecretary"
+    },
+    {
+      "Id": 10031,
+      "Name": "阿露（正月）",
+      "Nickname": [
+        "Aru",
+        "Aru (New Year)",
+        "アル（正月）",
+        "亞瑠（正月）",
+        "春露",
+        "春鲁",
+        "阿露（正月）",
+        "아루(새해)"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/10031.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Aru_New_Year_Icon.png"
+      ],
+      "School": "Gehenna",
+      "Club": "Kohshinjo68"
+    },
+    {
+      "Id": 20010,
+      "Name": "和香（温泉）",
+      "Nickname": [
+        "Nodoka",
+        "Nodoka (Hot Spring)",
+        "ノドカ（温泉）",
+        "和香（温泉）",
+        "和香（溫泉）",
+        "温泉和香",
+        "温泉望远镜",
+        "老板娘",
+        "노도카(온천)"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/20010.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Nodoka_Hot_Spring_Icon.png"
+      ],
+      "School": "RedWinter",
+      "Club": "Class227"
+    },
+    {
+      "Id": 10032,
+      "Name": "睦月（正月）",
+      "Nickname": [
+        "Mutsuki",
+        "Mutsuki (New Year)",
+        "ムツキ（正月）",
+        "新月",
+        "春月",
+        "春雷",
+        "無月（正月）",
+        "睦月（正月）",
+        "무츠키(새해)"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/10032.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Mutsuki_New_Year_Icon.png"
+      ],
+      "School": "Gehenna",
+      "Club": "Kohshinjo68"
+    },
+    {
+      "Id": 20011,
+      "Name": "芹香（正月）",
+      "Nickname": [
+        "Serika",
+        "Serika (New Year)",
+        "セリカ（正月）",
+        "春黑",
+        "春黑猫",
+        "芹香（正月）",
+        "茜香（正月）",
+        "세리카(새해)"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/20011.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Serika_New_Year_Icon.png"
+      ],
+      "School": "Abydos",
+      "Club": "Countermeasure"
+    },
+    {
+      "Id": 10033,
+      "Name": "若藻",
+      "Nickname": [
+        "Wakamo",
+        "ワカモ",
+        "大狐狸",
+        "若藻",
+        "藻子姐",
+        "黑狐",
+        "와카모"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/10033.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Wakamo_Icon.png",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Wakamo_Unmask_Icon.png",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Wakamo_Kimono_Icon.png"
+      ],
+      "School": "Hyakkiyako",
+      "Club": "EmptyClub"
+    },
+    {
+      "Id": 16008,
+      "Name": "吹雪",
+      "Nickname": [
+        "Fubuki",
+        "フブキ",
+        "吹雪",
+        "摆烂",
+        "摆烂姐",
+        "甜甜圈",
+        "후부키"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/16008.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Fubuki_Icon.png"
+      ],
+      "School": "Valkyrie",
+      "Club": "anzenkyoku"
+    },
+    {
+      "Id": 20012,
+      "Name": "濑名",
+      "Nickname": [
+        "Sena",
+        "jo护车",
+        "セナ",
+        "救护车",
+        "泥头车",
+        "濑名",
+        "濑奈",
+        "瀬奈",
+        "세나"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/20012.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Sena_Icon.png"
+      ],
+      "School": "Gehenna",
+      "Club": "Emergentology"
+    },
+    {
+      "Id": 20013,
+      "Name": "千寻",
+      "Nickname": [
+        "Chihiro",
+        "チヒロ",
+        "円",
+        "円香",
+        "千寻",
+        "千尋",
+        "치히로"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/20013.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Unreleased/各务 千寻_露营.png",
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Unreleased/各务 千寻_睡衣.png",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Chihiro_Icon.png",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Chihiro_Camp_Icon.png"
+      ],
+      "School": "Millennium",
+      "Club": "Veritas"
+    },
+    {
+      "Id": 10034,
+      "Name": "弥守",
+      "Nickname": [
+        "Mimori",
+        "ミモリ",
+        "三森",
+        "大和抚子",
+        "弥守",
+        "미모리"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/10034.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Mimori_Icon.png"
+      ],
+      "School": "Hyakkiyako",
+      "Club": "Shugyobu"
+    },
+    {
+      "Id": 10035,
+      "Name": "忧",
+      "Nickname": [
+        "Ui",
+        "ウイ",
+        "忧",
+        "憂",
+        "우이"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/10035.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Ui_Icon.png"
+      ],
+      "School": "Trinity",
+      "Club": "BookClub"
+    },
+    {
+      "Id": 10036,
+      "Name": "日向",
+      "Nickname": [
+        "Hinata",
+        "ヒナタ",
+        "日向",
+        "히나타"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/10036.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Hinata_Icon.png"
+      ],
+      "School": "Trinity",
+      "Club": "SisterHood"
+    },
+    {
+      "Id": 10037,
+      "Name": "玛丽娜",
+      "Nickname": [
+        "Marina",
+        "マリナ",
+        "保洁大妈",
+        "保洁阿姨",
+        "玛丽娜",
+        "玛利娜",
+        "瑪麗娜",
+        "阿姨",
+        "마리나"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/10037.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Marina_Icon.png"
+      ],
+      "School": "RedWinter",
+      "Club": "RedwinterSecretary"
+    },
+    {
+      "Id": 10038,
+      "Name": "宫子",
+      "Nickname": [
+        "Miyako",
+        "ミヤコ",
+        "你这样的大人",
+        "兔兔",
+        "兔子",
+        "宫子",
+        "都子",
+        "미야코"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/10038.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Miyako_Icon.png",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Oil_Drum_Icon.png"
+      ],
+      "School": "SRT",
+      "Club": "RabbitPlatoon"
+    },
+    {
+      "Id": 20014,
+      "Name": "咲",
+      "Nickname": [
+        "Saki",
+        "サキ",
+        "咲",
+        "咲希",
+        "사키"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/20014.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Saki_Icon.png",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Oil_Drum_Icon.png"
+      ],
+      "School": "SRT",
+      "Club": "RabbitPlatoon"
+    },
+    {
+      "Id": 10039,
+      "Name": "美游",
+      "Nickname": [
+        "Miyu",
+        "ミユ",
+        "垃圾兔",
+        "垃圾桶",
+        "垃姬兔",
+        "拉姬兔",
+        "美优",
+        "美優",
+        "美游",
+        "미유"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/10039.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Miyu_Icon.png"
+      ],
+      "School": "SRT",
+      "Club": "RabbitPlatoon"
+    },
+    {
+      "Id": 20015,
+      "Name": "枫",
+      "Nickname": [
+        "Kaede",
+        "カエデ",
+        "枫",
+        "楓",
+        "牌佬",
+        "카에데"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/20015.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Kaede_Icon.png",
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Unreleased/勇美 枫_导游.png"
+      ],
+      "School": "Hyakkiyako",
+      "Club": "Shugyobu"
+    },
+    {
+      "Id": 20016,
+      "Name": "伊吕波",
+      "Nickname": [
+        "168",
+        "Iroha",
+        "イロハ",
+        "一本好书",
+        "两本好书",
+        "伊吕ball",
+        "伊吕波",
+        "伊呂波",
+        "彩叶",
+        "红毛丹",
+        "虎式",
+        "이로하"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/20016.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Iroha_Icon.png"
+      ],
+      "School": "Gehenna",
+      "Club": "PandemoniumSociety"
+    },
+    {
+      "Id": 10040,
+      "Name": "月咏",
+      "Nickname": [
+        "Tsukuyo",
+        "ツクヨ",
+        "大只女",
+        "大野",
+        "巨忍",
+        "月咏",
+        "月夜",
+        "츠쿠요"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/10040.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Tsukuyo_Icon.png"
+      ],
+      "School": "Hyakkiyako",
+      "Club": "NinpoKenkyubu"
+    },
+    {
+      "Id": 16009,
+      "Name": "满",
+      "Nickname": [
+        "Michiru",
+        "ミチル",
+        "三千留",
+        "小满",
+        "满",
+        "部长",
+        "미치루"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/16009.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Michiru_Icon.png"
+      ],
+      "School": "Hyakkiyako",
+      "Club": "NinpoKenkyubu"
+    },
+    {
+      "Id": 10041,
+      "Name": "美咲",
+      "Nickname": [
+        "Misaki",
+        "ミサキ",
+        "円香",
+        "圆香",
+        "美咲",
+        "미사키"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/10041.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Misaki_Unmask_Icon.png",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Misaki Mask Icon.png"
+      ],
+      "School": "Arius",
+      "Club": "AriusSqud"
+    },
+    {
+      "Id": 20017,
+      "Name": "日和",
+      "Nickname": [
+        "Hiyori",
+        "ヒヨリ",
+        "日和",
+        "纳米肚肚",
+        "黑暗初音",
+        "히요리"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/20017.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Hiyori_Icon.png"
+      ],
+      "School": "Arius",
+      "Club": "AriusSqud"
+    },
+    {
+      "Id": 10042,
+      "Name": "亚津子",
+      "Nickname": [
+        "Atsuko",
+        "アツコ",
+        "亚津子",
+        "公主",
+        "墩子",
+        "敦子",
+        "秤砣",
+        "龇牙笑",
+        "아츠코"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/10042.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Atsuko_Icon.png",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Atsuko_Unmask_Icon.png",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Atsuko_Undersuit_Icon.png"
+      ],
+      "School": "Arius",
+      "Club": "AriusSqud"
+    },
+    {
+      "Id": 10043,
+      "Name": "若藻（泳装）",
+      "Nickname": [
+        "Wakamo",
+        "Wakamo (Swimsuit)",
+        "ワカモ（水着）",
+        "水狐",
+        "水狐狸",
+        "水若藻",
+        "水藻",
+        "若藻（泳装）",
+        "若藻（泳裝）",
+        "와카모(수영복)"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/10043.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Wakamo_Swimsuit_Icon.png",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Wakamo_Swimsuit_Unmask_Icon.png"
+      ],
+      "School": "Hyakkiyako",
+      "Club": "EmptyClub"
+    },
+    {
+      "Id": 10044,
+      "Name": "野宫（泳装）",
+      "Nickname": [
+        "Nonomi",
+        "Nonomi (Swimsuit)",
+        "ノノミ（水着）",
+        "水乃美",
+        "水富婆",
+        "野乃美（泳裝）",
+        "野宫（泳装）",
+        "노노미(수영복)"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/10044.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Nonomi_Swimsuit_Icon.png",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Nonomi_Swimsuit_Robber_Icon.png"
+      ],
+      "School": "Abydos",
+      "Club": "Countermeasure"
+    },
+    {
+      "Id": 10045,
+      "Name": "星野（泳装）",
+      "Nickname": [
+        "Hoshino",
+        "Hoshino (Swimsuit)",
+        "ホシノ（水着）",
+        "一动不动也好热阿",
+        "星野（泳装）",
+        "星野（泳裝）",
+        "水叔",
+        "水大叔",
+        "水星",
+        "水星野",
+        "호시노(수영복)"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/10045.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Hoshino_Swimsuit_Icon.png",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Hoshino_Swimsuit_Robber_Icon.png"
+      ],
+      "School": "Abydos",
+      "Club": "Countermeasure"
+    },
+    {
+      "Id": 26007,
+      "Name": "绫音（泳装）",
+      "Nickname": [
+        "Ayane",
+        "Ayane (Swimsuit)",
+        "アヤネ（水着）",
+        "水绫音",
+        "直升机",
+        "綾音（泳裝）",
+        "绫音（泳装）",
+        "아야네(수영복)"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/26007.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Ayane_Swimsuit_Icon.png"
+      ],
+      "School": "Abydos",
+      "Club": "Countermeasure"
+    },
+    {
+      "Id": 10046,
+      "Name": "泉奈（泳装）",
+      "Nickname": [
+        "Izuna",
+        "Izuna (Swimsuit)",
+        "イズナ（水着）",
+        "伊樹菜（泳裝）",
+        "水忍忍",
+        "水忍狐",
+        "水狐",
+        "水狐狸",
+        "泉奈（泳装）",
+        "이즈나(수영복)"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/10046.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Izuna_Swimsuit_Icon.png"
+      ],
+      "School": "Hyakkiyako",
+      "Club": "NinpoKenkyubu"
+    },
+    {
+      "Id": 10047,
+      "Name": "千世（泳装）",
+      "Nickname": [
+        "Chise",
+        "Chise (Swimsuit)",
+        "チセ（水着）",
+        "千世（泳装）",
+        "水千",
+        "水千世",
+        "知世（泳裝）",
+        "치세(수영복)"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/10047.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Chise_Swimsuit_Icon.png"
+      ],
+      "School": "Hyakkiyako",
+      "Club": "Onmyobu"
+    },
+    {
+      "Id": 26008,
+      "Name": "静子（泳装）",
+      "Nickname": [
+        "Shizuko",
+        "Shizuko (Swimsuit)",
+        "シズコ（水着）",
+        "水板娘",
+        "水老板娘",
+        "水静",
+        "水静子",
+        "静子（泳装）",
+        "靜子（泳裝）",
+        "시즈코(수영복)"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/26008.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Shizuko_Swimsuit_Icon.png"
+      ],
+      "School": "Hyakkiyako",
+      "Club": "MatsuriOffice"
+    },
+    {
+      "Id": 10048,
+      "Name": "纱织",
+      "Nickname": [
+        "Saori",
+        "サオリ",
+        "家人侠",
+        "沙織",
+        "纱织",
+        "骚梨",
+        "사오리"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/10048.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Saori_Icon.png",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Saori_Unmask_Icon.png",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Saori_Helmet_Icon.png"
+      ],
+      "School": "Arius",
+      "Club": "AriusSqud"
+    },
+    {
+      "Id": 10049,
+      "Name": "和纱",
+      "Nickname": [
+        "Kazusa",
+        "カズサ",
+        "凯茜帕鲁格",
+        "千紗",
+        "千纱",
+        "和纱",
+        "甜点猫",
+        "肥猫",
+        "黑猫",
+        "카즈사"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/10049.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Kazusa_Icon.png",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Kazusa_Old_Icon.png"
+      ],
+      "School": "Trinity",
+      "Club": "HoukagoDessert"
+    },
+    {
+      "Id": 20018,
+      "Name": "萌绘",
+      "Nickname": [
+        "Moe",
+        "モエ",
+        "萌",
+        "萌惠",
+        "萌绘",
+        "모에"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/20018.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Moe_Icon.png"
+      ],
+      "School": "SRT",
+      "Club": "RabbitPlatoon"
+    },
+    {
+      "Id": 10050,
+      "Name": "心奈",
+      "Nickname": [
+        "11岁",
+        "Kokona",
+        "ココナ",
+        "一佰昏",
+        "一百分",
+        "心奈",
+        "心菜",
+        "코코나",
+        "💯"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/10050.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Kokona_Icon.png"
+      ],
+      "School": "Shanhaijing",
+      "Club": "Meihuayuan"
+    },
+    {
+      "Id": 10051,
+      "Name": "歌原（应援团）",
+      "Nickname": [
+        "Utaha",
+        "Utaha (Cheer Squad)",
+        "ウタハ（応援団）",
+        "情热炮",
+        "拉炮",
+        "歌原（应援团）",
+        "詠葉（應援團）",
+        "우타하(응원단)"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/10051.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Utaha_Cheerleader_Icon.png"
+      ],
+      "School": "Millennium",
+      "Club": "Engineer"
+    },
+    {
+      "Id": 10052,
+      "Name": "诺亚",
+      "Nickname": [
+        "Noa",
+        "ノア",
+        "乃愛",
+        "乃爱",
+        "生理盐水",
+        "诺亚",
+        "诺雅",
+        "노아"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/10052.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Noa_Icon.png"
+      ],
+      "School": "Millennium",
+      "Club": "TheSeminar"
+    },
+    {
+      "Id": 16010,
+      "Name": "响（应援团）",
+      "Nickname": [
+        "Hibiki",
+        "Hibiki (Cheer Squad)",
+        "ヒビキ（応援団）",
+        "响（应援团）",
+        "拉拉响",
+        "響（應援團）",
+        "히비키(응원단)"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/16010.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Hibiki_Cheerleader_Icon.png"
+      ],
+      "School": "Millennium",
+      "Club": "Engineer"
+    },
+    {
+      "Id": 20019,
+      "Name": "茜（兔女郎）",
+      "Nickname": [
+        "Akane",
+        "Akane (Bunny)",
+        "アカネ（バニーガール）",
+        "朱音（兔女郎）",
+        "白兔",
+        "白兔女郎",
+        "茜（兔女郎）",
+        "아카네(바니걸)"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/20019.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Akane_Bunny_Girl_Icon.png"
+      ],
+      "School": "Millennium",
+      "Club": "CleanNClearing"
+    },
+    {
+      "Id": 10053,
+      "Name": "优香（体育服）",
+      "Nickname": [
+        "Yuuka",
+        "Yuuka (Track)",
+        "ユウカ（体操服）",
+        "优香（体育服）",
+        "体香",
+        "優香（體育服）",
+        "运动包人",
+        "运香",
+        "유우카(체육복)"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/10053.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Yuuka_Gym_Icon.png"
+      ],
+      "School": "Millennium",
+      "Club": "TheSeminar"
+    },
+    {
+      "Id": 10054,
+      "Name": "玛丽（体育服）",
+      "Nickname": [
+        "Mari",
+        "Mari (Track)",
+        "マリー（体操服）",
+        "体玛",
+        "体马",
+        "玛丽（体育服）",
+        "瑪麗（體育服）",
+        "마리(체육복)"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/10054.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Mari_Gym_Icon.png"
+      ],
+      "School": "Trinity",
+      "Club": "SisterHood"
+    },
+    {
+      "Id": 16011,
+      "Name": "莲见（体育服）",
+      "Nickname": [
+        "Hasumi",
+        "Hasumi (Track)",
+        "ハスミ（体操服）",
+        "体莲",
+        "莲见（体育服）",
+        "蓮實（體育服）",
+        "하스미(체육복)"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/16011.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Hasumi_Gym_Icon.png"
+      ],
+      "School": "Trinity",
+      "Club": "Justice"
+    },
+    {
+      "Id": 20020,
+      "Name": "日鞠",
+      "Nickname": [
+        "Himari",
+        "otto",
+        "ヒマリ",
+        "日鞠",
+        "超天才清楚系病弱美少女",
+        "超天才清楚系美少女",
+        "超天才病弱美少女",
+        "超天才美少女",
+        "轮椅",
+        "轮椅拐",
+        "阳葵",
+        "陽葵",
+        "히마리"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/20020.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Himari_Icon.png",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Himari_Ark_Uniform_Icon.png",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Himari_Winter_Icon.png"
+      ],
+      "School": "Millennium",
+      "Club": "SPTF"
+    },
+    {
+      "Id": 10055,
+      "Name": "时雨",
+      "Nickname": [
+        "Shigure",
+        "シグレ",
+        "时雨",
+        "時雨",
+        "酒蒙子",
+        "酒鬼",
+        "시구레"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/10055.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Shigure_Icon.png"
+      ],
+      "School": "RedWinter",
+      "Club": "Class227"
+    },
+    {
+      "Id": 10056,
+      "Name": "芹娜（圣诞节）",
+      "Nickname": [
+        "Serina",
+        "Serina (Christmas)",
+        "セリナ（クリスマス）",
+        "圣小护",
+        "圣诞小护士",
+        "芹奈（聖誕節）",
+        "芹娜（圣诞节）",
+        "세리나(크리스마스)"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/10056.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Serina_Christmas_Icon.png"
+      ],
+      "School": "Trinity",
+      "Club": "KnightsHospitaller"
+    },
+    {
+      "Id": 20021,
+      "Name": "花江（圣诞节）",
+      "Nickname": [
+        "Hanae",
+        "Hanae (Christmas)",
+        "ハナエ（クリスマス）",
+        "圣诞大护士",
+        "花江（圣诞节）",
+        "花繪（聖誕節）",
+        "하나에(크리스마스)"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/20021.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Hanae_Christmas_Icon.png"
+      ],
+      "School": "Trinity",
+      "Club": "KnightsHospitaller"
+    },
+    {
+      "Id": 10057,
+      "Name": "晴奈（正月）",
+      "Nickname": [
+        "Haruna",
+        "Haruna (New Year)",
+        "ハルナ（正月）",
+        "新春狙",
+        "春奈",
+        "春春奈",
+        "春晴奈",
+        "晴奈（正月）",
+        "爆发狙",
+        "羽留奈（正月）",
+        "하루나(새해)"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/10057.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Haruna_New_Year_Icon.png"
+      ],
+      "School": "Gehenna",
+      "Club": "GourmetClub"
+    },
+    {
+      "Id": 16012,
+      "Name": "纯子（正月）",
+      "Nickname": [
+        "Junko",
+        "Junko (New Year)",
+        "ジュンコ（正月）",
+        "春子",
+        "淳子（正月）",
+        "纯子（正月）",
+        "준코(새해)"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/16012.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Junko_New_Year_Icon.png"
+      ],
+      "School": "Gehenna",
+      "Club": "GourmetClub"
+    },
+    {
+      "Id": 20022,
+      "Name": "枫香（正月）",
+      "Nickname": [
+        "Fuuka",
+        "Fuuka (New Year)",
+        "フウカ（正月）",
+        "外卖婆",
+        "外送婆",
+        "春枫香",
+        "春锅",
+        "枫香（正月）",
+        "电驴",
+        "風華（正月）",
+        "후우카(새해)"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/20022.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Fuuka_New_Year_Icon.png"
+      ],
+      "School": "Gehenna",
+      "Club": "FoodService"
+    },
+    {
+      "Id": 10058,
+      "Name": "美弥",
+      "Nickname": [
+        "Mine",
+        "ミネ",
+        "团长",
+        "潘森",
+        "美弥",
+        "美禰",
+        "미네"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/10058.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Mine_Icon.png"
+      ],
+      "School": "Trinity",
+      "Club": "KnightsHospitaller"
+    },
+    {
+      "Id": 10059,
+      "Name": "未花",
+      "Nickname": [
+        "Mika",
+        "mika",
+        "ミカ",
+        "三力",
+        "公主",
+        "弥香",
+        "彌香",
+        "未花",
+        "瑞士卷",
+        "粉色大猩猩",
+        "미카"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/10059.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Mika_Icon.png",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Mika_Gym_Icon.png",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Mika_School_Swimsuit_Icon.png"
+      ],
+      "School": "Trinity",
+      "Club": "TeaParty"
+    },
+    {
+      "Id": 10060,
+      "Name": "惠",
+      "Nickname": [
+        "Megu",
+        "メグ",
+        "喷火器",
+        "喷火枪",
+        "大火龙",
+        "惠",
+        "메구"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/10060.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Megu_Icon.png",
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Unreleased/鬼怒川 霞_泳装.png"
+      ],
+      "School": "Gehenna",
+      "Club": "HotSpringsDepartment"
+    },
+    {
+      "Id": 20023,
+      "Name": "叶渚",
+      "Nickname": [
+        "Kanna",
+        "カンナ",
+        "叶渚",
+        "局长",
+        "康娜",
+        "狂犬",
+        "环奈",
+        "環奈",
+        "社畜",
+        "칸나"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/20023.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Kanna_Icon.png"
+      ],
+      "School": "Valkyrie",
+      "Club": "PublicPeaceBureau"
+    },
+    {
+      "Id": 10061,
+      "Name": "樱子",
+      "Nickname": [
+        "Sakurako",
+        "サクラコ",
+        "樱子",
+        "櫻子",
+        "觉悟",
+        "觉悟姐",
+        "사쿠라코"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/10061.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Sakurako_Icon.png",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Sakurako_Icon_3.png"
+      ],
+      "School": "Trinity",
+      "Club": "SisterHood"
+    },
+    {
+      "Id": 10062,
+      "Name": "时",
+      "Nickname": [
+        "Toki",
+        "トキ",
+        "季",
+        "时",
+        "机甲",
+        "高达",
+        "토키"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/10062.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Toki_Icon.png",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Toki_Mode_2_Icon.png",
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Unreleased/飞鸟马 时_校服.png",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Toki Abi-Eshufu Icon.png"
+      ],
+      "School": "Millennium",
+      "Club": "CleanNClearing"
+    },
+    {
+      "Id": 20024,
+      "Name": "渚",
+      "Nickname": [
+        "Nagisa",
+        "ナギサ",
+        "大渚教",
+        "渚",
+        "渚哥哥",
+        "红茶",
+        "나기사"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/20024.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Nagisa_Icon.png",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Nagisa Old Icon.png"
+      ],
+      "School": "Trinity",
+      "Club": "TeaParty"
+    },
+    {
+      "Id": 10063,
+      "Name": "小雪",
+      "Nickname": [
+        "Koyuki",
+        "コユキ",
+        "小雪",
+        "코유키"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/10063.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Unreleased/Koyuki_Bunny_Girl.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Unreleased/黑崎 小雪_睡衣.png",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Koyuki_Icon.png",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Koyuki_Bunny_Girl_Icon.png"
+      ],
+      "School": "Millennium",
+      "Club": "TheSeminar"
+    },
+    {
+      "Id": 10064,
+      "Name": "佳代子（正月）",
+      "Nickname": [
+        "Kayoko",
+        "Kayoko (New Year)",
+        "カヨコ（正月）",
+        "佳世子（正月）",
+        "佳代子（正月）",
+        "春代",
+        "春佳",
+        "카요코(새해)"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/10064.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Kayoko_New_Year_Icon.png"
+      ],
+      "School": "Gehenna",
+      "Club": "Kohshinjo68"
+    },
+    {
+      "Id": 20025,
+      "Name": "遥香（正月）",
+      "Nickname": [
+        "Haruka",
+        "Haruka (New Year)",
+        "ハルカ（正月）",
+        "春遥香",
+        "春香",
+        "遙香（正月）",
+        "遥香（正月）",
+        "하루카(새해)"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/20025.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Haruka_New_Year_Icon.png"
+      ],
+      "School": "Gehenna",
+      "Club": "Kohshinjo68"
+    },
+    {
+      "Id": 10065,
+      "Name": "果穗",
+      "Nickname": [
+        "Kaho",
+        "カホ",
+        "佳穗",
+        "力木",
+        "果穗",
+        "카호"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/10065.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Kaho_Icon.png"
+      ],
+      "School": "Hyakkiyako",
+      "Club": "Onmyobu"
+    },
+    {
+      "Id": 10066,
+      "Name": "爱丽丝（女仆）",
+      "Nickname": [
+        "Aris",
+        "Aris (Maid)",
+        "アリス（メイド）",
+        "女仆爱",
+        "愛麗絲（女僕）",
+        "扫地机器人",
+        "爱丽丝（女仆）",
+        "아리스(메이드)"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/10066.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Alice_Maid_Icon.png"
+      ],
+      "School": "Millennium",
+      "Club": "GameDev"
+    },
+    {
+      "Id": 10067,
+      "Name": "时（兔女郎）",
+      "Nickname": [
+        "Toki",
+        "Toki (Bunny)",
+        "トキ（バニーガール）",
+        "兔时",
+        "季（兔女郎）",
+        "时（兔女郎）",
+        "토키(바니걸)"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/10067.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Toki_Bunny_Girl_Icon.png"
+      ],
+      "School": "Millennium",
+      "Club": "CleanNClearing"
+    },
+    {
+      "Id": 26009,
+      "Name": "柚子（女仆）",
+      "Nickname": [
+        "Yuzu",
+        "Yuzu (Maid)",
+        "ユズ（メイド）",
+        "女仆柚",
+        "柚子（女仆）",
+        "柚子（女僕）",
+        "柚箱",
+        "箱子",
+        "箱柚",
+        "유즈(메이드)"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/26009.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Yuzu_Maid_Icon.png"
+      ],
+      "School": "Millennium",
+      "Club": "GameDev"
+    },
+    {
+      "Id": 10068,
+      "Name": "玲纱",
+      "Nickname": [
+        "Reisa",
+        "レイサ",
+        "挑战书",
+        "澪紗",
+        "澪纱",
+        "玲纱",
+        "甜甜圈",
+        "芋泥小孩",
+        "蕾纱",
+        "레이사"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/10068.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Reisa_Icon.png"
+      ],
+      "School": "Trinity",
+      "Club": "TrinityVigilance"
+    },
+    {
+      "Id": 10069,
+      "Name": "留美",
+      "Nickname": [
+        "Rumi",
+        "ルミ",
+        "厨子",
+        "厨师",
+        "大厨",
+        "炒饭",
+        "王留美",
+        "瑠美",
+        "留美",
+        "루미"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/10069.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Rumi_Icon.png"
+      ],
+      "School": "Shanhaijing",
+      "Club": "BlackTortoisePromenade"
+    },
+    {
+      "Id": 10070,
+      "Name": "南",
+      "Nickname": [
+        "Mina",
+        "ミナ",
+        "南",
+        "发哥",
+        "墨镜",
+        "弥奈",
+        "美奈",
+        "미나"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/10070.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Mina_Icon.png"
+      ],
+      "School": "Shanhaijing",
+      "Club": "Genryumon"
+    },
+    {
+      "Id": 20026,
+      "Name": "实梨",
+      "Nickname": [
+        "Minori",
+        "ミノリ",
+        "大喇叭",
+        "实乃里",
+        "实梨",
+        "实里",
+        "實里",
+        "工头",
+        "扩音器",
+        "游行",
+        "美乃里",
+        "미노리"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/20026.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Minori_Icon.png",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Minori_Old_Icon.png"
+      ],
+      "School": "RedWinter",
+      "Club": "LaborParty"
+    },
+    {
+      "Id": 10071,
+      "Name": "宫子（泳装）",
+      "Nickname": [
+        "Miyako",
+        "Miyako (Swimsuit)",
+        "ミヤコ（水着）",
+        "宫子（泳装）",
+        "水宫",
+        "水宫子",
+        "都子（泳裝）",
+        "미야코(수영복)"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/10071.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Miyako_Swimsuit_Icon.png"
+      ],
+      "School": "SRT",
+      "Club": "RabbitPlatoon"
+    },
+    {
+      "Id": 10072,
+      "Name": "咲（泳装）",
+      "Nickname": [
+        "Saki",
+        "Saki (Swimsuit)",
+        "サキ（水着）",
+        "咲希（泳裝）",
+        "咲（泳装）",
+        "水saki",
+        "水咲",
+        "사키(수영복)"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/10072.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Saki_Swimsuit_Icon.png"
+      ],
+      "School": "SRT",
+      "Club": "RabbitPlatoon"
+    },
+    {
+      "Id": 26010,
+      "Name": "美游（泳装）",
+      "Nickname": [
+        "Miyu",
+        "Miyu (Swimsuit)",
+        "ミユ（水着）",
+        "美優（泳裝）",
+        "美游（泳装）",
+        "미유(수영복)"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/26010.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Miyu_Swimsuit_Icon.png"
+      ],
+      "School": "SRT",
+      "Club": "RabbitPlatoon"
+    },
+    {
+      "Id": 20027,
+      "Name": "白子（泳装）",
+      "Nickname": [
+        "Shiroko",
+        "Shiroko (Swimsuit)",
+        "シロコ（水着）",
+        "水仓唯",
+        "水白子",
+        "白子（泳装）",
+        "白子（泳裝）",
+        "시로코(수영복)"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/20027.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Shiroko_Swimsuit_Icon.png"
+      ],
+      "School": "Abydos",
+      "Club": "Countermeasure"
+    },
+    {
+      "Id": 10073,
+      "Name": "忧（泳装）",
+      "Nickname": [
+        "Ui",
+        "Ui (Swimsuit)",
+        "ウイ（水着）",
+        "忧（泳装）",
+        "憂（泳裝）",
+        "우이(수영복)"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/10073.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Ui_Swimsuit_Icon.png"
+      ],
+      "School": "Trinity",
+      "Club": "BookClub"
+    },
+    {
+      "Id": 16013,
+      "Name": "小春（泳装）",
+      "Nickname": [
+        "Koharu",
+        "Koharu (Swimsuit)",
+        "コハル（水着）",
+        "咏春",
+        "小春（泳装）",
+        "小春（泳裝）",
+        "水春",
+        "泳春",
+        "코하루(수영복)"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/16013.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Koharu_Swimsuit_Icon.png"
+      ],
+      "School": "Trinity",
+      "Club": "RemedialClass"
+    },
+    {
+      "Id": 20028,
+      "Name": "日向（泳装）",
+      "Nickname": [
+        "Hinata",
+        "Hinata (Swimsuit)",
+        "ヒナタ（水着）",
+        "日向（泳装）",
+        "日向（泳裝）",
+        "水日向",
+        "히나타(수영복)"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/20028.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Hinata_Swimsuit_Icon.png"
+      ],
+      "School": "Trinity",
+      "Club": "SisterHood"
+    },
+    {
+      "Id": 10074,
+      "Name": "花子（泳装）",
+      "Nickname": [
+        "Hanako",
+        "Hanako (Swimsuit)",
+        "ハナコ（水着）",
+        "水花",
+        "水花子",
+        "紫攻花子",
+        "花子（泳装）",
+        "花子（泳裝）",
+        "하나코(수영복)"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/10074.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Hanako_Swimsuit_Icon.png"
+      ],
+      "School": "Trinity",
+      "Club": "RemedialClass"
+    },
+    {
+      "Id": 20029,
+      "Name": "弥守（泳装）",
+      "Nickname": [
+        "Mimori",
+        "Mimori (Swimsuit)",
+        "ミモリ（水着）",
+        "三森（泳裝）",
+        "弥守（泳装）",
+        "미모리(수영복)"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/20029.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Mimori_Swimsuit_Icon.png"
+      ],
+      "School": "Hyakkiyako",
+      "Club": "Shugyobu"
+    },
+    {
+      "Id": 10075,
+      "Name": "梅露",
+      "Nickname": [
+        "Meru",
+        "メル",
+        "愛瑠",
+        "梅露",
+        "爱瑠",
+        "芽瑠",
+        "메루"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/10075.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Unreleased/Meru_Hot_Spring.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Meru_Icon.png",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Meru_Old_Icon.png",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Meru_Hot_Spring_Icon.png"
+      ],
+      "School": "RedWinter",
+      "Club": "KnowledgeLiberationFront"
+    },
+    {
+      "Id": 13013,
+      "Name": "红叶",
+      "Nickname": [
+        "Momiji",
+        "モミジ",
+        "熊熊",
+        "紅葉",
+        "红叶",
+        "모미지"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/13013.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Momiji_Icon.png",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Momiji_Old_Icon.png"
+      ],
+      "School": "RedWinter",
+      "Club": "KnowledgeLiberationFront"
+    },
+    {
+      "Id": 10076,
+      "Name": "小鸟（应援团）",
+      "Nickname": [
+        "Kotori",
+        "Kotori (Cheer Squad)",
+        "コトリ（応援団）",
+        "亞都梨（應援團）",
+        "小鸟（应援团）",
+        "拉拉鸟",
+        "코토리(응원단)"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/10076.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Kotori_Cheerleader_Icon.png"
+      ],
+      "School": "Millennium",
+      "Club": "Engineer"
+    },
+    {
+      "Id": 20030,
+      "Name": "晴奈（体育服）",
+      "Nickname": [
+        "Haruna",
+        "Haruna (Track)",
+        "ハルナ（体操服）",
+        "体奈",
+        "晴奈（体育服）",
+        "羽留奈（體育服）",
+        "运动狙",
+        "运奈",
+        "하루나(체육복)"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/20030.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Haruna_Gym_Icon.png"
+      ],
+      "School": "Gehenna",
+      "Club": "GourmetClub"
+    },
+    {
+      "Id": 10077,
+      "Name": "一花",
+      "Nickname": [
+        "Ichika",
+        "ichika",
+        "イチカ",
+        "一花",
+        "大号杂鱼酱",
+        "大杂鱼",
+        "眯眯眼",
+        "이치카"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/10077.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Ichika_Icon.png"
+      ],
+      "School": "Trinity",
+      "Club": "Justice"
+    },
+    {
+      "Id": 10078,
+      "Name": "霞",
+      "Nickname": [
+        "Kasumi",
+        "カスミ",
+        "佳澄",
+        "霞",
+        "카스미"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/10078.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Kasumi_Icon.png",
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Unreleased/鬼怒川 霞_泳装.png"
+      ],
+      "School": "Gehenna",
+      "Club": "HotSpringsDepartment"
+    },
+    {
+      "Id": 20031,
+      "Name": "时雨（温泉）",
+      "Nickname": [
+        "Shigure",
+        "Shigure (Hot Spring)",
+        "シグレ（温泉）",
+        "时雨（温泉）",
+        "時雨（溫泉）",
+        "시구레(온천)"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/20031.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Shigure_Hot_Spring_Icon.png"
+      ],
+      "School": "RedWinter",
+      "Club": "Class227"
+    },
+    {
+      "Id": 10079,
+      "Name": "御坂美琴",
+      "Nickname": [
+        "Level5",
+        "Mikoto",
+        "Misaka Mikoto",
+        "御坂美琴",
+        "炮姐",
+        "超电磁炮",
+        "미사카 미코토"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/10079.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Misaka_Mikoto_Icon.png"
+      ],
+      "School": "Tokiwadai",
+      "Club": "EmptyClub"
+    },
+    {
+      "Id": 10080,
+      "Name": "食蜂操祈",
+      "Nickname": [
+        "Level5",
+        "Misaki",
+        "Shokuhou Misaki",
+        "女王",
+        "常盘台的女王",
+        "心灵掌握",
+        "食蜂女王",
+        "食蜂操祈",
+        "쇼쿠호 미사키"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/10080.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Shokuhou_Misaki_Icon.png"
+      ],
+      "School": "Tokiwadai",
+      "Club": "EmptyClub"
+    },
+    {
+      "Id": 26011,
+      "Name": "佐天泪子",
+      "Nickname": [
+        "Level6",
+        "Ruiko",
+        "Saten Ruiko",
+        "上升气流",
+        "佐天泪子",
+        "佐天涙子",
+        "泪爷",
+        "사텐 루이코"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/26011.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Saten_Ruiko_Icon.png"
+      ],
+      "School": "Sakugawa",
+      "Club": "EmptyClub"
+    },
+    {
+      "Id": 10081,
+      "Name": "紫",
+      "Nickname": [
+        "Yukari",
+        "ユカリ",
+        "优花梨",
+        "油咖喱",
+        "由佳莉",
+        "由佳里",
+        "由加莉",
+        "由加里",
+        "由香里",
+        "紫",
+        "紫璃",
+        "紫草",
+        "紫蓠",
+        "缘里",
+        "유카리",
+        "📪里",
+        "📮里"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/10081.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Yukari_Miko_Icon.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Yukari_Icon.png",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Yukari_Middle_School_Icon.png"
+      ],
+      "School": "Hyakkiyako",
+      "Club": "Hyakkayouran"
+    },
+    {
+      "Id": 10082,
+      "Name": "莲华",
+      "Nickname": [
+        "Renge",
+        "レンゲ",
+        "莲华",
+        "蓮華",
+        "렌게"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/10082.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Renge_Icon.png"
+      ],
+      "School": "Hyakkiyako",
+      "Club": "Hyakkayouran"
+    },
+    {
+      "Id": 10083,
+      "Name": "桔梗",
+      "Nickname": [
+        "Kikyou",
+        "キキョウ",
+        "桔梗",
+        "黑猫",
+        "키쿄"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/10083.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Kikyou_Icon.png"
+      ],
+      "School": "Hyakkiyako",
+      "Club": "Hyakkayouran"
+    },
+    {
+      "Id": 20032,
+      "Name": "艾米（泳装）",
+      "Nickname": [
+        "Eimi",
+        "Eimi (Swimsuit)",
+        "エイミ（水着）",
+        "艾米（泳装）",
+        "英美（泳裝）",
+        "에이미(수영복)"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/20032.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Eimi_Swimsuit_Icon.png"
+      ],
+      "School": "Millennium",
+      "Club": "SPTF"
+    },
+    {
+      "Id": 10084,
+      "Name": "小玉（露营）",
+      "Nickname": [
+        "Kotama",
+        "Kotama (Camp)",
+        "キャンタマ",
+        "コタマ（キャンプ）",
+        "小玉（露營）",
+        "小玉（露营）",
+        "山玉",
+        "山芋",
+        "金玉",
+        "코타마(캠핑)"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/10084.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Kotama_Camp_Icon.png"
+      ],
+      "School": "Millennium",
+      "Club": "Veritas"
+    },
+    {
+      "Id": 10085,
+      "Name": "晴（露营）",
+      "Nickname": [
+        "Hare",
+        "Hare (Camp)",
+        "ハレ（キャンプ）",
+        "小红书",
+        "小红薯",
+        "山钩",
+        "晴（露營）",
+        "晴（露营）",
+        "하레(캠핑)"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/10085.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Hare_Camp_Icon.png"
+      ],
+      "School": "Millennium",
+      "Club": "Veritas"
+    },
+    {
+      "Id": 10087,
+      "Name": "亚子（礼服）",
+      "Nickname": [
+        "Ako",
+        "Ako (Dress)",
+        "アコ（ドレス）",
+        "亚子",
+        "亚子（礼服）",
+        "亞子（禮服）",
+        "贵宾犬",
+        "아코(드레스)"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/10087.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Ako_Dress_Icon.png"
+      ],
+      "School": "Gehenna",
+      "Club": "Fuuki"
+    },
+    {
+      "Id": 16014,
+      "Name": "伊吹",
+      "Nickname": [
+        "Ibuki",
+        "イブキ",
+        "伊吹",
+        "吉祥物",
+        "小孩",
+        "이부키"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/16014.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Ibuki_Icon.png",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Ibuki_Dress_Icon.png",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Ibuki_Old_Icon.png"
+      ],
+      "School": "Gehenna",
+      "Club": "PandemoniumSociety"
+    },
+    {
+      "Id": 20033,
+      "Name": "真琴",
+      "Nickname": [
+        "Makoto",
+        "マコト",
+        "猴王",
+        "真琴",
+        "마코토"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/20033.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Makoto_Icon.png",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Makoto_Dress_Icon.png"
+      ],
+      "School": "Gehenna",
+      "Club": "PandemoniumSociety"
+    },
+    {
+      "Id": 10086,
+      "Name": "日奈（礼服）",
+      "Nickname": [
+        "Hina",
+        "Hina (Dress)",
+        "ヒナ（ドレス）",
+        "委员长",
+        "日奈（礼服）",
+        "礼奈",
+        "礼服奈",
+        "钢琴奈",
+        "陽奈（禮服）",
+        "魔王",
+        "히나(드레스)"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/10086.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Hina_Dress_Icon.png"
+      ],
+      "School": "Gehenna",
+      "Club": "Fuuki"
+    },
+    {
+      "Id": 10088,
+      "Name": "佳代子（礼服）",
+      "Nickname": [
+        "Kayoko",
+        "Kayoko (Dress)",
+        "カヨコ（ドレス）",
+        "佳世子（禮服）",
+        "佳代子（礼服）",
+        "카요코(드레스)"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/10088.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Kayoko_Dress_Icon.png"
+      ],
+      "School": "Gehenna",
+      "Club": "Kohshinjo68"
+    },
+    {
+      "Id": 10089,
+      "Name": "阿露（礼服）",
+      "Nickname": [
+        "Aru",
+        "Aru (Dress)",
+        "アル（ドレス）",
+        "亞瑠（禮服）",
+        "礼露",
+        "礼鲁",
+        "阿露（礼服）",
+        "아루(드레스)"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/10089.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Aru_Dress_Icon.png"
+      ],
+      "School": "Gehenna",
+      "Club": "Kohshinjo68"
+    },
+    {
+      "Id": 20034,
+      "Name": "明里（正月）",
+      "Nickname": [
+        "Akari",
+        "Akari (New Year)",
+        "アカリ（正月）",
+        "亞伽里（正月）",
+        "明里（正月）",
+        "아카리(새해)"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/20034.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Akari_New_Year_Icon.png"
+      ],
+      "School": "Gehenna",
+      "Club": "GourmetClub"
+    },
+    {
+      "Id": 10090,
+      "Name": "海夏",
+      "Nickname": [
+        "Umika",
+        "ウミカ",
+        "海夏",
+        "海花",
+        "海香",
+        "狗炮",
+        "우미카"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/10090.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Umika_Icon.png",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Umika Old Icon.png"
+      ],
+      "School": "Hyakkiyako",
+      "Club": "MatsuriOffice"
+    },
+    {
+      "Id": 20035,
+      "Name": "椿（导游）",
+      "Nickname": [
+        "Tsubaki",
+        "Tsubaki (Guide)",
+        "ツバキ（ガイド）",
+        "导狗",
+        "椿（导游）",
+        "椿（導覽員）",
+        "狗导",
+        "츠바키(가이드)"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/20035.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Tsubaki_Guide_Icon.png"
+      ],
+      "School": "Hyakkiyako",
+      "Club": "Shugyobu"
+    },
+    {
+      "Id": 10091,
+      "Name": "和纱（乐队）",
+      "Nickname": [
+        "Kazusa",
+        "Kazusa (Band)",
+        "カズサ（バンド）",
+        "乐队猫",
+        "乐队纱",
+        "千紗（樂團）",
+        "和纱（乐队）",
+        "纱乐",
+        "贝斯猫",
+        "카즈사(밴드)"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/10091.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Kazusa_Band_Icon.png"
+      ],
+      "School": "Trinity",
+      "Club": "HoukagoDessert"
+    },
+    {
+      "Id": 10092,
+      "Name": "好美（乐队）",
+      "Nickname": [
+        "Yoshimi",
+        "Yoshimi (Band)",
+        "ヨシミ（バンド）",
+        "乐美",
+        "乐队美",
+        "吉美",
+        "喜美（樂團）",
+        "好美（乐队）",
+        "요시미(밴드)"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/10092.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Yoshimi_Band_Icon.png"
+      ],
+      "School": "Trinity",
+      "Club": "HoukagoDessert"
+    },
+    {
+      "Id": 16015,
+      "Name": "爱莉（乐队）",
+      "Nickname": [
+        "Airi",
+        "Airi (Band)",
+        "アイリ（バンド）",
+        "乐冰",
+        "乐队冰",
+        "愛莉（樂團）",
+        "爱莉（乐队）",
+        "아이리(밴드)"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/16015.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Airi_Band_Icon.png"
+      ],
+      "School": "Trinity",
+      "Club": "HoukagoDessert"
+    },
+    {
+      "Id": 10093,
+      "Name": "绮良",
+      "Nickname": [
+        "Kirara",
+        "kirara",
+        "キララ",
+        "琪拉拉",
+        "綺羅羅",
+        "绮罗罗",
+        "绮良",
+        "绮良良",
+        "闪亮亮",
+        "키라라"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/10093.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Kirara_Icon.png"
+      ],
+      "School": "Gehenna",
+      "Club": "ShinySparkleSociety"
+    },
+    {
+      "Id": 10094,
+      "Name": "桃井（女仆）",
+      "Nickname": [
+        "Momoi",
+        "Momoi (Maid)",
+        "モモイ（メイド）",
+        "桃井（女仆）",
+        "桃井（女僕）",
+        "모모이(메이드)"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/10094.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Momoi_Maid_Icon.png"
+      ],
+      "School": "Millennium",
+      "Club": "GameDev"
+    },
+    {
+      "Id": 10095,
+      "Name": "绿（女仆）",
+      "Nickname": [
+        "Midori",
+        "Midori (Maid)",
+        "ミドリ（メイド）",
+        "綠（女僕）",
+        "绿（女仆）",
+        "미도리(메이드)"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/10095.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Midori_Maid_Icon.png"
+      ],
+      "School": "Millennium",
+      "Club": "GameDev"
+    },
+    {
+      "Id": 20036,
+      "Name": "芹香（泳装）",
+      "Nickname": [
+        "Serika",
+        "Serika (Swimsuit)",
+        "セリカ（水着）",
+        "水黑猫",
+        "芹香（泳装）",
+        "茜香（泳裝）",
+        "세리카(수영복)"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/20036.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Serika_Swimsuit_Icon.png"
+      ],
+      "School": "Abydos",
+      "Club": "Countermeasure"
+    },
+    {
+      "Id": 10096,
+      "Name": "叶渚（泳装）",
+      "Nickname": [
+        "Kanna",
+        "Kanna (Swimsuit)",
+        "カンナ（水着）",
+        "叶渚（泳装）",
+        "環奈（泳裝）",
+        "칸나(수영복)"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/10096.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Kanna_Swimsuit_Icon.png"
+      ],
+      "School": "Valkyrie",
+      "Club": "PublicPeaceBureau"
+    },
+    {
+      "Id": 20037,
+      "Name": "吹雪（泳装）",
+      "Nickname": [
+        "Fubuki",
+        "Fubuki (Swimsuit)",
+        "フブキ（水着）",
+        "吹雪（泳装）",
+        "吹雪（泳裝）",
+        "후부키(수영복)"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/20037.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Fubuki_Swimsuit_Icon.png"
+      ],
+      "School": "Valkyrie",
+      "Club": "anzenkyoku"
+    },
+    {
+      "Id": 26012,
+      "Name": "桐乃（泳装）",
+      "Nickname": [
+        "Kirino",
+        "Kirino (Swimsuit)",
+        "キリノ（水着）",
+        "桐乃（泳装）",
+        "桐乃（泳裝）",
+        "키리노(수영복)"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/26012.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Kirino_Swimsuit_Icon.png"
+      ],
+      "School": "Valkyrie",
+      "Club": "anzenkyoku"
+    },
+    {
+      "Id": 10097,
+      "Name": "萌绘（泳装）",
+      "Nickname": [
+        "Moe",
+        "Moe (Swimsuit)",
+        "モエ（水着）",
+        "萌绘（泳装）",
+        "萌（泳裝）",
+        "모에(수영복)"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/10097.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Moe_Swimsuit_Icon.png"
+      ],
+      "School": "SRT",
+      "Club": "RabbitPlatoon"
+    },
+    {
+      "Id": 10098,
+      "Name": "星野（临战）",
+      "Nickname": [
+        "Hoshino",
+        "Hoshino (Armed)",
+        "ホシノ（臨戦）",
+        "星战",
+        "星野（临战）",
+        "星野（武裝）",
+        "百叔",
+        "盾大叔",
+        "호시노(무장)"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/10098.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Hoshino_Armed_Icon.png"
+      ],
+      "School": "Abydos",
+      "Club": "Countermeasure"
+    },
+    {
+      "Id": 10100,
+      "Name": "白子*恐怖",
+      "Nickname": [
+        "Shiroko*Terror",
+        "Shiroko*terror",
+        "シロコ＊テラー",
+        "大白子",
+        "白子*TERROR",
+        "白子*恐怖",
+        "白子＊TERROR",
+        "白子＊恐怖",
+        "黑子",
+        "시로코*테러"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/10100.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Shiroko_Terror_Icon.png",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Shiroko_Terror_2_Icon.png",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Shiroko_Terror_Robber_Icon.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Shiroko_Terror_2_Robber_Icon.webp"
+      ],
+      "School": "Abydos",
+      "Club": "AbydosStudentCouncil"
+    },
+    {
+      "Id": 10101,
+      "Name": "纱织（泳装）",
+      "Nickname": [
+        "Saori",
+        "Saori (Swimsuit)",
+        "サオリ（水着）",
+        "沙織（泳裝）",
+        "纱织（泳装）",
+        "사오리(수영복)"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/10101.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Saori_Swimsuit_Icon.png"
+      ],
+      "School": "Arius",
+      "Club": "AriusSqud"
+    },
+    {
+      "Id": 10102,
+      "Name": "日和（泳装）",
+      "Nickname": [
+        "Hiyori",
+        "Hiyori (Swimsuit)",
+        "ヒヨリ（水着）",
+        "日和（泳装）",
+        "日和（泳裝）",
+        "히요리(수영복)"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/10102.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Hiyori_Swimsuit_Icon.png"
+      ],
+      "School": "Arius",
+      "Club": "AriusSqud"
+    },
+    {
+      "Id": 26013,
+      "Name": "亚津子（泳装）",
+      "Nickname": [
+        "Atsuko",
+        "Atsuko (Swimsuit)",
+        "アツコ（水着）",
+        "亚津子（泳装）",
+        "敦子（泳裝）",
+        "아츠코(수영복)"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/26013.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Atsuko_Swimsuit_Icon.png"
+      ],
+      "School": "Arius",
+      "Club": "AriusSqud"
+    },
+    {
+      "Id": 10103,
+      "Name": "玛丽娜（旗袍）",
+      "Nickname": [
+        "71",
+        "Marina",
+        "Marina (Qipao)",
+        "マリナ（チーパオ）",
+        "旗姨",
+        "玛丽娜（旗袍）",
+        "瑪麗娜（旗袍）",
+        "마리나(치파오)"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/10103.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Marina_Qipao_Icon.png"
+      ],
+      "School": "RedWinter",
+      "Club": "RedwinterSecretary"
+    },
+    {
+      "Id": 20038,
+      "Name": "智惠（旗袍）",
+      "Nickname": [
+        "Tomoe",
+        "Tomoe (Qipao)",
+        "トモエ（チーパオ）",
+        "旗8",
+        "旗袍惠",
+        "智惠（旗袍）",
+        "토모에(치파오)"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/20038.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Tomoe_Qipao_Icon.png"
+      ],
+      "School": "RedWinter",
+      "Club": "RedwinterSecretary"
+    },
+    {
+      "Id": 10104,
+      "Name": "丽情",
+      "Nickname": [
+        "Reijo",
+        "レイジョ",
+        "丽情",
+        "令女",
+        "레이죠"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/10104.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Reijo_Icon.png"
+      ],
+      "School": "Shanhaijing",
+      "Club": "BlackTortoisePromenade"
+    },
+    {
+      "Id": 20039,
+      "Name": "妃咲",
+      "Nickname": [
+        "Kisaki",
+        "kisaki",
+        "ksk",
+        "キサキ",
+        "妃咲",
+        "妃姬",
+        "키사키"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/20039.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Kisaki_Icon.png"
+      ],
+      "School": "Shanhaijing",
+      "Club": "Genryumon"
+    },
+    {
+      "Id": 10105,
+      "Name": "玛丽（偶像）",
+      "Nickname": [
+        "Mari",
+        "Mari (Pop Idol)",
+        "マリー（アイドル）",
+        "玛丽（偶像）",
+        "瑪麗（偶像）",
+        "마리(아이돌)"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/10105.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Mari_Idol_Icon.png"
+      ],
+      "School": "Trinity",
+      "Club": "SisterHood"
+    },
+    {
+      "Id": 10106,
+      "Name": "樱子（偶像）",
+      "Nickname": [
+        "Sakurako",
+        "Sakurako (Pop Idol)",
+        "サクラコ（アイドル）",
+        "樱子（偶像）",
+        "櫻子（偶像）",
+        "사쿠라코(아이돌)"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/10106.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Sakurako_Idol_Icon.png"
+      ],
+      "School": "Trinity",
+      "Club": "SisterHood"
+    },
+    {
+      "Id": 16016,
+      "Name": "美弥（偶像）",
+      "Nickname": [
+        "Mine",
+        "Mine (Pop Idol)",
+        "ミネ（アイドル）",
+        "美弥（偶像）",
+        "美禰（偶像）",
+        "미네(아이돌)"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/16016.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Mine_Idol_Icon.png"
+      ],
+      "School": "Trinity",
+      "Club": "KnightsHospitaller"
+    },
+    {
+      "Id": 20040,
+      "Name": "皋月",
+      "Nickname": [
+        "Satsuki",
+        "サツキ",
+        "皋月",
+        "皐月",
+        "사츠키"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/20040.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Satsuki_Icon.png"
+      ],
+      "School": "Gehenna",
+      "Club": "PandemoniumSociety"
+    },
+    {
+      "Id": 10107,
+      "Name": "千明",
+      "Nickname": [
+        "Chiaki",
+        "チアキ",
+        "千明",
+        "千秋",
+        "치아키"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/10107.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Chiaki_Icon.png"
+      ],
+      "School": "Gehenna",
+      "Club": "PandemoniumSociety"
+    },
+    {
+      "Id": 10108,
+      "Name": "优香（睡衣）",
+      "Nickname": [
+        "Yuuka",
+        "Yuuka (Pajamas)",
+        "ユウカ（パジャマ）",
+        "优香（睡衣）",
+        "優香（睡衣）",
+        "睡衣香",
+        "睡香",
+        "유우카(파자마)"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/10108.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Yuuka_Pajamas_Icon.png"
+      ],
+      "School": "Millennium",
+      "Club": "TheSeminar"
+    },
+    {
+      "Id": 10109,
+      "Name": "诺亚（睡衣）",
+      "Nickname": [
+        "Noa",
+        "Noa (Pajamas)",
+        "ノア（パジャマ）",
+        "乃愛（睡衣）",
+        "诺亚（睡衣）",
+        "노아(파자마)"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/10109.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Noa_Pajamas_Icon.png"
+      ],
+      "School": "Millennium",
+      "Club": "TheSeminar"
+    },
+    {
+      "Id": 10110,
+      "Name": "圣娅",
+      "Nickname": [
+        "Seia",
+        "セイア",
+        "圣亚",
+        "圣娅",
+        "聖亞",
+        "谜语人",
+        "세이아"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/10110.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Seia_Icon.png",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Seia Box Icon.png"
+      ],
+      "School": "Trinity",
+      "Club": "TeaParty"
+    },
+    {
+      "Id": 10112,
+      "Name": "明日奈（校服）",
+      "Nickname": [
+        "Asuna",
+        "Asuna (School)",
+        "アスナ（制服）",
+        "明日奈（制服）",
+        "明日奈（校服）",
+        "아스나(교복)"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/10112.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Asuna_Schoolgirl_Icon.png"
+      ],
+      "School": "Millennium",
+      "Club": "CleanNClearing"
+    },
+    {
+      "Id": 26014,
+      "Name": "花凛（校服）",
+      "Nickname": [
+        "Karin",
+        "Karin (School)",
+        "カリン（制服）",
+        "花凛（制服）",
+        "花凛（校服）",
+        "카린(교복)"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/26014.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Karin_Schoolgirl_Icon.png"
+      ],
+      "School": "Millennium",
+      "Club": "CleanNClearing"
+    },
+    {
+      "Id": 10111,
+      "Name": "妮禄（校服）",
+      "Nickname": [
+        "Neru",
+        "Neru (School)",
+        "ネル（制服）",
+        "妮禄（校服）",
+        "寧瑠（制服）",
+        "네루(교복)"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/10111.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Neru_Schoolgirl_Icon.png"
+      ],
+      "School": "Millennium",
+      "Club": "CleanNClearing"
+    },
+    {
+      "Id": 20041,
+      "Name": "莉音",
+      "Nickname": [
+        "Rio",
+        "リオ",
+        "毁灭菇",
+        "理绪",
+        "莉央",
+        "莉音",
+        "리오"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/20041.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Rio_Icon.png",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Rio Winter Icon.png"
+      ],
+      "School": "Millennium",
+      "Club": "TheSeminar"
+    },
+    {
+      "Id": 20042,
+      "Name": "真纪（露营）",
+      "Nickname": [
+        "Maki",
+        "Maki (Camp)",
+        "マキ（キャンプ）",
+        "真紀（露營）",
+        "真纪（露营）",
+        "마키(캠핑)"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/20042.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Maki_Camp_Icon.png"
+      ],
+      "School": "Millennium",
+      "Club": "Veritas"
+    },
+    {
+      "Id": 10113,
+      "Name": "濑名（私服）",
+      "Nickname": [
+        "Sena",
+        "Sena (Casual)",
+        "セナ（私服）",
+        "濑名（私服）",
+        "瀬奈（私服）",
+        "세나(사복)"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/10113.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Sena_Casual_Icon.png"
+      ],
+      "School": "Gehenna",
+      "Club": "Emergentology"
+    },
+    {
+      "Id": 10114,
+      "Name": "朱莉（打工）",
+      "Nickname": [
+        "Juri",
+        "Juri (Part-Timer)",
+        "ジュリ（アルバイト）",
+        "工牛",
+        "朱莉（打工）",
+        "茱莉（打工）",
+        "주리(아르바이트)"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/10114.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Juri_Part_Timer_Icon.png"
+      ],
+      "School": "Gehenna",
+      "Club": "FoodService"
+    },
+    {
+      "Id": 20043,
+      "Name": "泉（正月）",
+      "Nickname": [
+        "Izumi",
+        "Izumi (New Year)",
+        "イズミ（正月）",
+        "泉（正月）",
+        "이즈미(새해)"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/20043.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Izumi_New_Year_Icon.png"
+      ],
+      "School": "Gehenna",
+      "Club": "GourmetClub"
+    },
+    {
+      "Id": 10115,
+      "Name": "莱依",
+      "Nickname": [
+        "Rei",
+        "レイ",
+        "莉",
+        "莱依",
+        "레이"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/10115.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Rei_Icon.png"
+      ],
+      "School": "Millennium",
+      "Club": "TrainingClub"
+    },
+    {
+      "Id": 20044,
+      "Name": "堇（打工）",
+      "Nickname": [
+        "Sumire",
+        "Sumire (Part-Timer)",
+        "スミレ（アルバイト）",
+        "堇（打工）",
+        "工堇",
+        "스미레(아르바이트)"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/20044.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Sumire_Part_Timer_Icon.png"
+      ],
+      "School": "Millennium",
+      "Club": "TrainingClub"
+    },
+    {
+      "Id": 10116,
+      "Name": "纱织（礼服）",
+      "Nickname": [
+        "Saori",
+        "Saori (Dress)",
+        "サオリ（ドレス）",
+        "沙織（禮服）",
+        "纱织（礼服）",
+        "사오리(드레스)"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/10116.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Saori_Dress_Icon.png",
+        "https://BlueArcbox.github.io/resources/Avatars/Gamekee/378377.png"
+      ],
+      "School": "Arius",
+      "Club": "AriusSqud"
+    },
+    {
+      "Id": 10117,
+      "Name": "光",
+      "Nickname": [
+        "Hikari",
+        "ヒカリ",
+        "光",
+        "小光",
+        "蜜瓜雪糕",
+        "히카리"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/10117.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Hikari_Icon.png"
+      ],
+      "School": "Highlander",
+      "Club": "CentralControlCenter"
+    },
+    {
+      "Id": 10118,
+      "Name": "望",
+      "Nickname": [
+        "Nozomi",
+        "ノゾミ",
+        "小望",
+        "希望",
+        "望",
+        "蜜瓜雪糕",
+        "노조미"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/10118.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Nozomi_Icon.png"
+      ],
+      "School": "Highlander",
+      "Club": "CentralControlCenter"
+    },
+    {
+      "Id": 16017,
+      "Name": "青叶",
+      "Nickname": [
+        "Aoba",
+        "アオバ",
+        "青叶",
+        "青葉",
+        "아오바"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/16017.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Aoba_Icon.png"
+      ],
+      "School": "Highlander",
+      "Club": "FreightLogisticsDepartment"
+    },
+    {
+      "Id": 20045,
+      "Name": "菲娜（导游）",
+      "Nickname": [
+        "Pina",
+        "Pina (Guide)",
+        "フィーナ（ガイド）",
+        "菲娜（导游）",
+        "菲娜（導覽員）",
+        "피나(가이드)"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/20045.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Pina_Guide_Icon.png"
+      ],
+      "School": "Hyakkiyako",
+      "Club": "MatsuriOffice"
+    },
+    {
+      "Id": 10119,
+      "Name": "名草",
+      "Nickname": [
+        "Nagusa",
+        "ナグサ",
+        "名草",
+        "白色三角形",
+        "나구사"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/10119.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Nagusa_Icon.png",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Nagusa Old Icon.png"
+      ],
+      "School": "Hyakkiyako",
+      "Club": "Hyakkayouran"
+    },
+    {
+      "Id": 20046,
+      "Name": "尼娅",
+      "Nickname": [
+        "Niya",
+        "ニヤ",
+        "仁耶",
+        "妮娅",
+        "尼娅",
+        "니야"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/20046.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Niya_Icon.png",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Niya Wounded Icon.png"
+      ],
+      "School": "Hyakkiyako",
+      "Club": "Onmyobu"
+    },
+    {
+      "Id": 10120,
+      "Name": "夏（乐队）",
+      "Nickname": [
+        "Natsu",
+        "Natsu (Band)",
+        "ナツ（バンド）",
+        "夏（乐队）",
+        "夏（樂團）",
+        "나츠(밴드)"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/10120.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Natsu_Band_Icon.png"
+      ],
+      "School": "Trinity",
+      "Club": "HoukagoDessert"
+    },
+    {
+      "Id": 20047,
+      "Name": "桔梗（泳装）",
+      "Nickname": [
+        "Kikyou",
+        "Kikyou (Swimsuit)",
+        "キキョウ（水着）",
+        "桔梗（泳装）",
+        "桔梗（泳裝）",
+        "키쿄(수영복)"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/20047.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Kikyou_Swimsuit_Icon.png"
+      ],
+      "School": "Hyakkiyako",
+      "Club": "Hyakkayouran"
+    },
+    {
+      "Id": 13014,
+      "Name": "莲华（泳装）",
+      "Nickname": [
+        "Renge",
+        "Renge (Swimsuit)",
+        "レンゲ（水着）",
+        "莲华（泳装）",
+        "蓮華（泳裝）",
+        "렌게(수영복)"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/13014.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Renge_Swimsuit_Icon.png"
+      ],
+      "School": "Hyakkiyako",
+      "Club": "Hyakkayouran"
+    },
+    {
+      "Id": 10121,
+      "Name": "紫（泳装）",
+      "Nickname": [
+        "Yukari",
+        "Yukari (Swimsuit)",
+        "ユカリ（水着）",
+        "油咖喱",
+        "紫（泳装）",
+        "紫（泳裝）",
+        "유카리(수영복)"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/10121.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Yukari_Swimsuit_Icon.png"
+      ],
+      "School": "Hyakkiyako",
+      "Club": "Hyakkayouran"
+    },
+    {
+      "Id": 10123,
+      "Name": "圣娅（泳装）",
+      "Nickname": [
+        "Seia",
+        "Seia (Swimsuit)",
+        "セイア（水着）",
+        "圣娅（泳装）",
+        "聖亞（泳裝）",
+        "세이아(수영복)"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/10123.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Seia_Swimsuit_Icon.png"
+      ],
+      "School": "Trinity",
+      "Club": "TeaParty"
+    },
+    {
+      "Id": 10124,
+      "Name": "莲见（泳装）",
+      "Nickname": [
+        "Hasumi",
+        "Hasumi (Swimsuit)",
+        "ハスミ（水着）",
+        "莲见（泳装）",
+        "蓮實（泳裝）",
+        "하스미(수영복)"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/10124.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Hasumi_Swimsuit_Icon.png"
+      ],
+      "School": "Trinity",
+      "Club": "Justice"
+    },
+    {
+      "Id": 26015,
+      "Name": "一花（泳装）",
+      "Nickname": [
+        "Ichika",
+        "Ichika (Swimsuit)",
+        "イチカ（水着）",
+        "一花（泳装）",
+        "一花（泳裝）",
+        "大号杂鱼酱",
+        "水一花",
+        "이치카(수영복)"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/26015.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Ichika_Swimsuit_Icon.png"
+      ],
+      "School": "Trinity",
+      "Club": "Justice"
+    },
+    {
+      "Id": 10122,
+      "Name": "未花（泳装）",
+      "Nickname": [
+        "Mika",
+        "Mika (Swimsuit)",
+        "ミカ（水着）",
+        "彌香（泳裝）",
+        "未花（泳装）",
+        "미카(수영복)"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/10122.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Mika_Swimsuit_Icon.png"
+      ],
+      "School": "Trinity",
+      "Club": "TeaParty"
+    },
+    {
+      "Id": 20048,
+      "Name": "渚（泳装）",
+      "Nickname": [
+        "Nagisa",
+        "Nagisa (Swimsuit)",
+        "ナギサ（水着）",
+        "渚（泳装）",
+        "渚（泳裝）",
+        "나기사(수영복)"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/20048.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Nagisa_Swimsuit_Icon.png"
+      ],
+      "School": "Trinity",
+      "Club": "TeaParty"
+    },
+    {
+      "Id": 10125,
+      "Name": "绘里",
+      "Nickname": [
+        "Eri",
+        "エリ",
+        "繪梨",
+        "绘里",
+        "에리"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/10125.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Eri_Icon.png"
+      ],
+      "School": "WildHunt",
+      "Club": "OccultClub"
+    },
+    {
+      "Id": 10126,
+      "Name": "庚",
+      "Nickname": [
+        "Kanoe",
+        "カノエ",
+        "庚",
+        "鹿江",
+        "카노에"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/10126.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Kanoe_Icon.png"
+      ],
+      "School": "WildHunt",
+      "Club": "OccultClub"
+    },
+    {
+      "Id": 20049,
+      "Name": "美咲（泳装）",
+      "Nickname": [
+        "Misaki",
+        "Misaki (Swimsuit)",
+        "ミサキ（水着）",
+        "美咲（泳装）",
+        "美咲（泳裝）",
+        "미사키(수영복)"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/20049.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Misaki Swimsuit Icon.png"
+      ],
+      "School": "Arius",
+      "Club": "AriusSqud"
+    },
+    {
+      "Id": 10127,
+      "Name": "美代",
+      "Nickname": [
+        "Miyo",
+        "ミヨ",
+        "美代",
+        "미요"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/10127.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Miyo Icon.png"
+      ],
+      "School": "WildHunt",
+      "Club": "FreeTradeCartel"
+    },
+    {
+      "Id": 10128,
+      "Name": "冬",
+      "Nickname": [
+        "Fuyu",
+        "フユ",
+        "冬",
+        "冬优",
+        "후유"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/10128.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Fuyu Icon.png"
+      ],
+      "School": "WildHunt",
+      "Club": "FreeTradeCartel"
+    },
+    {
+      "Id": 20050,
+      "Name": "律",
+      "Nickname": [
+        "Ritsu",
+        "リツ",
+        "律",
+        "리츠"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/20050.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Ritsu Icon.png"
+      ],
+      "School": "WildHunt",
+      "Club": "FreeTradeCartel"
+    },
+    {
+      "Id": 10129,
+      "Name": "铃美（魔法）",
+      "Nickname": [
+        "Suzumi",
+        "Suzumi (Magical)",
+        "スズミ（マジカル）",
+        "鈴美（魔法少女）",
+        "铃美（魔法）",
+        "魔闪",
+        "스즈미(매지컬)"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/10129.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Suzumi Magical Icon.png"
+      ],
+      "School": "Trinity",
+      "Club": "TrinityVigilance"
+    },
+    {
+      "Id": 16018,
+      "Name": "兰舞",
+      "Nickname": [
+        "Helmet",
+        "Rabu",
+        "Sukeban",
+        "love",
+        "ラブ",
+        "不良学生",
+        "不良少女",
+        "兰舞",
+        "良舞",
+        "钢盔团",
+        "라브"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/16018.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Rabu_Icon.png",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Rabu_Swimsuit_Icon.png"
+      ],
+      "School": "Trinity",
+      "Club": "EmptyClub"
+    },
+    {
+      "Id": 20051,
+      "Name": "玲纱（魔法）",
+      "Nickname": [
+        "Reisa",
+        "Reisa (Magical)",
+        "レイサ（マジカル）",
+        "澪紗（魔法少女）",
+        "玲纱（魔法）",
+        "魔芋",
+        "레이사(매지컬)"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/20051.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Reisa Magical Icon.png"
+      ],
+      "School": "Trinity",
+      "Club": "TrinityVigilance"
+    },
+    {
+      "Id": 10130,
+      "Name": "昴",
+      "Nickname": [
+        "486",
+        "Subaru",
+        "スバル",
+        "昴",
+        "스바루"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/10130.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Subaru Icon.png"
+      ],
+      "School": "Arius",
+      "Club": "NicomediasTroop"
+    },
+    {
+      "Id": 10131,
+      "Name": "贵音",
+      "Nickname": [
+        "Takane",
+        "タカネ",
+        "貴音",
+        "贵音",
+        "타카네"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/10131.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Takane_Icon.png"
+      ],
+      "School": "RedWinter",
+      "Club": "PublishingDepartment"
+    },
+    {
+      "Id": 20052,
+      "Name": "八云",
+      "Nickname": [
+        "Yakumo",
+        "ヤクモ",
+        "八云",
+        "八雲",
+        "야쿠모"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/20052.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Yakumo_Icon.png"
+      ],
+      "School": "RedWinter",
+      "Club": "PublishingDepartment"
+    },
+    {
+      "Id": 10132,
+      "Name": "月咏（礼服）",
+      "Nickname": [
+        "Tsukuyo",
+        "Tsukuyo (Dress)",
+        "ツクヨ（ドレス）",
+        "巨忍",
+        "月咏（礼服）",
+        "月夜（禮服）",
+        "츠쿠요(드레스)"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/10132.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Tsukuyo_Dress_Icon.png"
+      ],
+      "School": "Hyakkiyako",
+      "Club": "NinpoKenkyubu"
+    },
+    {
+      "Id": 20053,
+      "Name": "满（礼服）",
+      "Nickname": [
+        "Michiru",
+        "Michiru (Dress)",
+        "ミチル（ドレス）",
+        "三千留（禮服）",
+        "小满",
+        "满（礼服）",
+        "미치루(드레스)"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/20053.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Michiru Dress Icon.png"
+      ],
+      "School": "Hyakkiyako",
+      "Club": "NinpoKenkyubu"
+    },
+    {
+      "Id": 10133,
+      "Name": "莉音（临战）",
+      "Nickname": [
+        "Rio",
+        "Rio (Armed)",
+        "リオ（臨戦）",
+        "莉央（武裝）",
+        "莉音（临战）",
+        "리오(무장)"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/10133.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Rio Armed Icon.png"
+      ],
+      "School": "Millennium",
+      "Club": "TheSeminar"
+    },
+    {
+      "Id": 16019,
+      "Name": "时（临战）",
+      "Nickname": [
+        "Toki",
+        "Toki (Armed)",
+        "トキ（臨戦）",
+        "季（武裝）",
+        "时（临战）",
+        "토키(무장)"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/16019.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Toki Armed Icon.png"
+      ],
+      "School": "Millennium",
+      "Club": "CleanNClearing"
+    },
+    {
+      "Id": 20054,
+      "Name": "日鞠（临战）",
+      "Nickname": [
+        "Himari",
+        "Himari (Armed)",
+        "ヒマリ（臨戦）",
+        "日鞠（临战）",
+        "陽葵（武裝）",
+        "히마리(무장)"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/20054.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Himari Armed Icon.png"
+      ],
+      "School": "Millennium",
+      "Club": "SPTF"
+    },
+    {
+      "Id": 10134,
+      "Name": "爱丽丝（临战）",
+      "Nickname": [
+        "Aris",
+        "Aris (Armed)",
+        "アリス（臨戦）",
+        "愛麗絲（武裝）",
+        "爱丽丝（临战）",
+        "아리스(무장)"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/10134.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Alice_Armed_Icon.png"
+      ],
+      "School": "Millennium",
+      "Club": "GameDev"
+    },
+    {
+      "Id": 10135,
+      "Name": "Kei",
+      "Nickname": [
+        "Kei",
+        "key",
+        "ケイ",
+        "凯伊",
+        "케이"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/10135.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Kei Icon.png",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Kei Prototype Icon.png",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Kei Robot Icon.png"
+      ],
+      "School": "Millennium",
+      "Club": "SPTF"
+    },
+    {
+      "Id": 10136,
+      "Name": "艾米（临战）",
+      "Nickname": [
+        "Eimi",
+        "Eimi (Armed)",
+        "エイミ（臨戦）",
+        "临战艾米",
+        "艾米（临战）",
+        "英美（武裝）",
+        "에이미(무장)"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/10136.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Eimi Armed Icon.png"
+      ],
+      "School": "Millennium",
+      "Club": "SPTF"
+    },
+    {
+      "Id": 20055,
+      "Name": "柚子（临战）",
+      "Nickname": [
+        "Yuzu",
+        "Yuzu (Armed)",
+        "ユズ（臨戦）",
+        "柚子（临战）",
+        "柚子（武裝）",
+        "유즈(무장)"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/20055.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Yuzu Armed Icon.png"
+      ],
+      "School": "Millennium",
+      "Club": "GameDev"
+    },
+    {
+      "Id": 20056,
+      "Name": "小雪（睡衣）",
+      "Nickname": [
+        "Koyuki",
+        "Koyuki (Pajamas)",
+        "コユキ（パジャマ）",
+        "小雪（睡衣）",
+        "코유키(파자마)"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/20056.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Koyuki Pajamas Icon.png"
+      ],
+      "School": "Millennium",
+      "Club": "TheSeminar"
+    },
+    {
+      "Id": 10137,
+      "Name": "心华",
+      "Nickname": [
+        "Konoka",
+        "konoka",
+        "コノカ",
+        "心华",
+        "木乃香",
+        "코노카"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/10137.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Konoka Icon.png"
+      ],
+      "School": "Valkyrie",
+      "Club": "PublicPeaceBureau"
+    },
+    {
+      "Id": 10138,
+      "Name": "莱娜",
+      "Nickname": [
+        "Rena",
+        "レナ",
+        "玲奈",
+        "莱娜",
+        "레나"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/10138.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Rena Icon.png"
+      ],
+      "School": "WildHunt",
+      "Club": "OccultClub"
+    },
+    {
+      "Id": 20057,
+      "Name": "茜（制服）",
+      "Nickname": [
+        "Akane",
+        "Akane (School)",
+        "アカネ（制服）",
+        "朱音（制服）",
+        "茜（制服）",
+        "아카네(교복)"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/20057.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Akane Schoolgirl Icon.png"
+      ],
+      "School": "Millennium",
+      "Club": "CleanNClearing"
+    },
+    {
+      "Id": 10139,
+      "Name": "妮可",
+      "Nickname": [
+        "Niko",
+        "ニコ",
+        "仁子",
+        "妮可",
+        "니코"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/10139.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Niko_Icon.png"
+      ],
+      "School": "SRT",
+      "Club": "FoxSquad"
+    },
+    {
+      "Id": 10140,
+      "Name": "胡桃",
+      "Nickname": [
+        "Kurumi",
+        "クルミ",
+        "胡桃",
+        "쿠루미"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/10140.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Kurumi_Icon.png"
+      ],
+      "School": "SRT",
+      "Club": "FoxSquad"
+    },
+    {
+      "Id": 16020,
+      "Name": "音葵",
+      "Nickname": [
+        "Otogi",
+        "オトギ",
+        "御伽",
+        "音葵",
+        "오토기"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/16020.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Otogi_Icon.png"
+      ],
+      "School": "SRT",
+      "Club": "FoxSquad"
+    },
+    {
+      "Id": 20058,
+      "Name": "绘里香",
+      "Nickname": [
+        "Erika",
+        "erika",
+        "エリカ",
+        "繪里香",
+        "绘梨香",
+        "绘里香",
+        "艾丽卡",
+        "에리카"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/20058.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Erika_Icon.png"
+      ],
+      "School": "Gehenna",
+      "Club": "ShinySparkleSociety"
+    },
+    {
+      "Id": 10141,
+      "Name": "遥香（礼服）",
+      "Nickname": [
+        "Haruka",
+        "Haruka (Dress)",
+        "ハルカ（ドレス）",
+        "遙香（禮服）",
+        "遥香（礼服）",
+        "하루카(드레스)"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/10141.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Haruka_Dress_Icon.png",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Haruka_Suit_Icon.png"
+      ],
+      "School": "Gehenna",
+      "Club": "Kohshinjo68"
+    },
+    {
+      "Id": 20059,
+      "Name": "睦月（礼服）",
+      "Nickname": [
+        "Mutsuki",
+        "Mutsuki (Dress)",
+        "ムツキ（ドレス）",
+        "無月（禮服）",
+        "睦月（礼服）",
+        "무츠키(드레스)"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/20059.webp",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Mutsuki_Dress_Icon.png",
+        "https://BlueArcbox.github.io/resources/Avatars/Fandom/Mutsuki_Suit_Icon.png"
+      ],
+      "School": "Gehenna",
+      "Club": "Kohshinjo68"
+    },
+    {
+      "Id": 10142,
+      "Name": "名草（泳装）",
+      "Nickname": [
+        "Nagusa",
+        "Nagusa (Swimsuit)",
+        "ナグサ（水着）",
+        "名草（泳装）",
+        "名草（泳裝）",
+        "나구사(수영복)"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/10142.webp"
+      ],
+      "School": "Hyakkiyako",
+      "Club": "Hyakkayouran"
+    },
+    {
+      "Id": 10143,
+      "Name": "瞬（泳装）",
+      "Nickname": [
+        "Shun",
+        "Shun (Swimsuit)",
+        "シュン（水着）",
+        "旬（泳裝）",
+        "瞬（泳装）",
+        "슌(수영복)"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/10143.webp"
+      ],
+      "School": "Shanhaijing",
+      "Club": "Meihuayuan"
+    },
+    {
+      "Id": 10144,
+      "Name": "瞬（泳装）",
+      "Nickname": [
+        "Shun",
+        "Shunling (Swimsuit)",
+        "シュン（水着）",
+        "小旬（泳裝）",
+        "瞬（泳装）",
+        "슈에링(수영복)"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/10144.webp"
+      ],
+      "School": "Shanhaijing",
+      "Club": "Meihuayuan"
+    },
+    {
+      "Id": 10145,
+      "Name": "妃咲（泳装）",
+      "Nickname": [
+        "Kisaki",
+        "Kisaki (Swimsuit)",
+        "キサキ（水着）",
+        "妃咲（泳装）",
+        "妃姬（泳裝）",
+        "키사키(수영복)"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/10145.webp"
+      ],
+      "School": "Shanhaijing",
+      "Club": "Genryumon"
+    },
+    {
+      "Id": 10146,
+      "Name": "真琴（泳装）",
+      "Nickname": [
+        "Makoto",
+        "Makoto (Swimsuit)",
+        "マコト（水着）",
+        "真琴（泳装）",
+        "真琴（泳裝）",
+        "마코토(수영복)"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/10146.webp"
+      ],
+      "School": "Gehenna",
+      "Club": "PandemoniumSociety"
+    },
+    {
+      "Id": 10147,
+      "Name": "皋月（泳装）",
+      "Nickname": [
+        "Satsuki",
+        "Satsuki (Swimsuit)",
+        "サツキ（水着）",
+        "皋月（泳装）",
+        "皐月（泳裝）",
+        "사츠키(수영복)"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/10147.webp"
+      ],
+      "School": "Gehenna",
+      "Club": "PandemoniumSociety"
+    },
+    {
+      "Id": 26016,
+      "Name": "千明（泳装）",
+      "Nickname": [
+        "Chiaki",
+        "Chiaki (Swimsuit)",
+        "チアキ（水着）",
+        "千明（泳装）",
+        "千秋（泳裝）",
+        "치아키(수영복)"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/26016.webp"
+      ],
+      "School": "Gehenna",
+      "Club": "PandemoniumSociety"
+    },
+    {
+      "Id": 10148,
+      "Name": "伊吕波（泳装）",
+      "Nickname": [
+        "Iroha",
+        "Iroha (Swimsuit)",
+        "イロハ（水着）",
+        "伊吕波（泳装）",
+        "伊呂波（泳裝）",
+        "이로하(수영복)"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/10148.webp"
+      ],
+      "School": "Gehenna",
+      "Club": "PandemoniumSociety"
+    },
+    {
+      "Id": 20060,
+      "Name": "伊吹（泳装）",
+      "Nickname": [
+        "Ibuki",
+        "Ibuki (Swimsuit)",
+        "イブキ（水着）",
+        "伊吹（泳装）",
+        "伊吹（泳裝）",
+        "이부키(수영복)"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/20060.webp"
+      ],
+      "School": "Gehenna",
+      "Club": "PandemoniumSociety"
+    },
+    {
+      "Id": 10149,
+      "Name": "心",
+      "Nickname": [
+        "Kokoro",
+        "ココロ",
+        "心",
+        "코코로"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/10149.webp"
+      ],
+      "School": "Odyssey",
+      "Club": "DivingClub"
+    },
+    {
+      "Id": 10150,
+      "Name": "琴音",
+      "Nickname": [
+        "Kotone",
+        "コトネ",
+        "琴音",
+        "코토네"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/10150.webp"
+      ],
+      "School": "Odyssey",
+      "Club": "DivingClub"
+    },
+    {
+      "Id": 20061,
+      "Name": "霞（泳装）",
+      "Nickname": [
+        "Kasumi",
+        "カスミ（水着）",
+        "霞（泳装）",
+        "카스미(수영복)"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/20061.webp"
+      ],
+      "School": "Gehenna",
+      "Club": "HotSpringsDepartment"
+    },
+    {
+      "Id": 10151,
+      "Name": "安娜",
+      "Nickname": [
+        "Anna",
+        "アンナ",
+        "安娜",
+        "안나"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/10151.webp"
+      ],
+      "School": "RedWinter",
+      "Club": "Class183"
+    },
+    {
+      "Id": 20062,
+      "Name": "叶莲娜",
+      "Nickname": [
+        "Erina",
+        "エリナ",
+        "叶莲娜",
+        "에리나"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/20062.webp"
+      ],
+      "School": "RedWinter",
+      "Club": "Class183"
+    },
+    {
+      "Id": 10152,
+      "Name": "纺",
+      "Nickname": [
+        "Tsumugi",
+        "ツムギ",
+        "纺",
+        "츠무기"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/10152.webp"
+      ],
+      "School": "WildHunt",
+      "Club": "OccultClub"
+    },
+    {
+      "Id": 10153,
+      "Name": "日富美（赛车）",
+      "Nickname": [
+        "Hifumi",
+        "ヒフミ（レーシング）",
+        "日富美（赛车）",
+        "히후미(레이싱)"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/10153.webp"
+      ],
+      "School": "Trinity",
+      "Club": "RemedialClass"
+    },
+    {
+      "Id": 20063,
+      "Name": "梓（赛车）",
+      "Nickname": [
+        "Azusa",
+        "アズサ（レーシング）",
+        "梓（赛车）",
+        "아즈사(레이싱)"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/20063.webp"
+      ],
+      "School": "Trinity",
+      "Club": "RemedialClass"
+    },
+    {
+      "Id": 26017,
+      "Name": "兰娜",
+      "Nickname": [
+        "Rana",
+        "ラナ",
+        "兰娜",
+        "时雨羽衣",
+        "라나"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/26017.webp"
+      ],
+      "School": "RedWinter",
+      "Club": "Class183"
+    },
+    {
+      "Id": 10154,
+      "Name": "爱美",
+      "Nickname": [
+        "Manami",
+        "マナミ",
+        "爱美",
+        "마나미"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/10154.webp"
+      ],
+      "School": "WildHunt",
+      "Club": "AssemblyOfArts"
+    },
+    {
+      "Id": 20064,
+      "Name": "丽",
+      "Nickname": [
+        "Urara",
+        "ウララ",
+        "丽",
+        "우라라"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/20064.webp"
+      ],
+      "School": "WildHunt",
+      "Club": "AssemblyOfArts"
+    },
+    {
+      "Id": 10155,
+      "Name": "志美子（魔法）",
+      "Nickname": [
+        "Shimiko",
+        "シミコ（マジカル）",
+        "志美子（魔法）",
+        "시미코(매지컬)"
+      ],
+      "Avatars": [
+        "https://BlueArcbox.github.io/resources/Avatars/Kivo/Released/10155.webp"
+      ],
+      "School": "Trinity",
+      "Club": "BookClub"
+    }
+  ]
+}
